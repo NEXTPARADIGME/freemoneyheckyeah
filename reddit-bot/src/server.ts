@@ -20,8 +20,16 @@ async function subredditName(): Promise<string> {
 }
 
 // On install, mark what is already in the feed as done, so only later updates get posted.
+// If the feed can't be read yet (domain still under Reddit review), install anyway:
+// the feed is short, so at worst a few older updates get posted later, 2 per hour.
 async function markAllPosted(): Promise<number> {
-  const feed = await readFeed();
+  let feed: Feed;
+  try {
+    feed = await readFeed();
+  } catch (err) {
+    console.warn('install: could not read the feed yet:', err);
+    return 0;
+  }
   for (const u of feed.updates) await redis.set(postedKey(u.id), 'skipped-on-install');
   return feed.updates.length;
 }
@@ -43,8 +51,10 @@ async function postNewUpdates(): Promise<string[]> {
 }
 
 function send(res: ServerResponse, status: number, body: unknown): void {
-  res.writeHead(status, { 'content-type': 'application/json' });
-  res.end(JSON.stringify(body));
+  const json = JSON.stringify(body);
+  // Devvit rejects responses without a Content-Length.
+  res.writeHead(status, { 'content-type': 'application/json', 'content-length': Buffer.byteLength(json) });
+  res.end(json);
 }
 
 async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> {
