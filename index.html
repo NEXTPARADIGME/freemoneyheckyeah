@@ -79,6 +79,11 @@ footer p{margin:4px 0;max-width:80ch}
 </div></footer>
 <script src="data.js"></script>
 <script>
+/* Click tracking: Umami Cloud (cookieless, no consent banner needed). Paste the website ID between the quotes to turn it on. */
+window.FMHY_UMAMI_ID = "";
+if (window.FMHY_UMAMI_ID) { const u = document.createElement("script"); u.defer = true; u.src = "https://cloud.umami.is/script.js"; u.dataset.websiteId = window.FMHY_UMAMI_ID; document.head.appendChild(u); }
+</script>
+<script>
 {
 const P = window.FMHY_PAGES || [], A = window.FMHY_AVOID || {patterns:[],graveyard:[]}, N = window.FMHY_NEWS || [];
 const G = [["Earn","Earn money"],["Save","Save money"],["Free","Get it free"],["Help","Help"]];
@@ -100,7 +105,7 @@ const all = P.flatMap(p => p.sections.flatMap(s => s.items));
 const count = p => p.sections.reduce((n, s) => n + s.items.filter(ok).length, 0);
 const byG = g => P.filter(p => p.group === g);
 
-const item = it => `<li>${it[4] ? '<span class="star" title="Top pick">★ </span>' : ''}<a href="${esc(it[5] || it[1])}" rel="noopener${it[5] ? ' sponsored' : ''}" target="_blank"><b>${esc(it[0])}</b></a> - ${esc(it[2])} <span class="r">${regs(it).map(r => esc(RN[r] || r)).join(", ")}</span></li>`;
+const item = it => `<li>${it[4] ? '<span class="star" title="Top pick">★ </span>' : ''}<a href="${esc(it[5] || it[1])}" rel="noopener${it[5] ? ' sponsored' : ''}" target="_blank" data-umami-event="outbound" data-umami-event-site="${esc(it[0])}" data-umami-event-ref="${it[5] ? 'yes' : 'no'}"><b>${esc(it[0])}</b></a> - ${esc(it[2])} <span class="r">${regs(it).map(r => esc(RN[r] || r)).join(", ")}</span></li>`;
 const sections = (p, jump, cls) => {
   const ss = p.sections.map((s, i) => ({s, i, items: s.items.filter(ok)})).filter(x => x.items.length);
   if (!ss.length) return '<p class="empty">Nothing here matches your filters. Try another country or turn off Top picks.</p>';
