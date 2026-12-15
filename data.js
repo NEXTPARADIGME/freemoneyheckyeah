@@ -153,7 +153,7 @@ window.FMHY_PAGES = [
    ["Receipt Hog","https://www.receipthog.com","Coins for scanning receipts, paid by PayPal.","US"],
    ["Checkout 51","https://www.checkout51.com","Weekly grocery offers paid as cashback.","US CA"],
    ["Caddle","https://www.caddle.ca","Canadian app with receipts, surveys and offers.","CA"],
-   ["Shopmium","https://www.shopmium.com","Cashback on specific supermarket products.","FR UK EU"]
+   ["Shopmium","https://www.shopmium.com","Cashback on specific supermarket products.","FR UK US EU"]
   ]},
   { h: "Card-linked and in-store offers", items: [
    ["Upside","https://www.upside.com","Cashback on fuel, groceries and restaurants.","US CA",1],
@@ -169,7 +169,7 @@ window.FMHY_PAGES = [
   { h: "Student and youth discounts", items: [
    ["UNiDAYS","https://www.myunidays.com","Free student discounts at big brands.","WW",1],
    ["Student Beans","https://www.studentbeans.com","Student discount codes worldwide.","WW"],
-   ["Pass Culture","https://pass.culture.fr","French state credit for young people to spend on books, cinema and courses. The amounts were cut in 2026.","FR",1]
+   ["Pass Culture","https://pass.culture.fr","French state credit for 15 to 21 year olds to spend on books, cinema and courses. The amounts were cut in 2026.","FR",1]
   ]}
  ]
 },
@@ -344,7 +344,7 @@ window.FMHY_PAGES = [
    ["Olio","https://olioapp.com","Neighbours and shops give away spare food for free.","UK WW"]
   ]},
   { h: "Grocery offers", items: [
-   ["Shopmium","https://www.shopmium.com","Cashback on specific supermarket products, sometimes free.","FR UK EU",1],
+   ["Shopmium","https://www.shopmium.com","Cashback on specific supermarket products, sometimes free.","FR UK US EU",1],
    ["Fetch","https://fetch.com","Points on every grocery receipt.","US"],
    ["Checkout 51","https://www.checkout51.com","Weekly grocery cashback offers.","US CA"],
    ["Flipp","https://flipp.com","All the weekly supermarket flyers in one app.","US CA"],
@@ -427,7 +427,7 @@ window.FMHY_PAGES = [
   ]},
   { h: "Free with a library card", items: [
    ["Libby","https://libbyapp.com","Free e-books and audiobooks from your local library.","US CA UK AU WW",1],
-   ["Hoopla","https://www.hoopladigital.com","Free films, music and comics with a library card.","US CA"],
+   ["Hoopla","https://www.hoopladigital.com","Free films, music and comics with a library card.","US CA AU"],
    ["Kanopy","https://www.kanopy.com","Free films with a library or university card.","US CA UK AU"]
   ]}
  ]
