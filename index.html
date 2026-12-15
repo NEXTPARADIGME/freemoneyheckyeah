@@ -107,7 +107,7 @@ const byG = g => P.filter(p => p.group === g);
 
 const item = it => `<li>${it[4] ? '<span class="star" title="Top pick">★ </span>' : ''}<a href="${esc(it[5] || it[1])}" rel="noopener${it[5] ? ' sponsored' : ''}" target="_blank" data-umami-event="outbound" data-umami-event-site="${esc(it[0])}" data-umami-event-ref="${it[5] ? 'yes' : 'no'}"><b>${esc(it[0])}</b></a> - ${esc(it[2])} <span class="r">${regs(it).map(r => esc(RN[r] || r)).join(", ")}</span></li>`;
 const sections = (p, jump, cls) => {
-  const ss = p.sections.map((s, i) => ({s, i, items: s.items.filter(ok)})).filter(x => x.items.length);
+  const ss = p.sections.map((s, i) => ({s, i, items: s.items.filter(ok).map((it, k) => [it, k]).sort((x, y) => (y[0][4] ? 1 : 0) - (x[0][4] ? 1 : 0) || x[1] - y[1]).map(x => x[0])})).filter(x => x.items.length);
   if (!ss.length) return '<p class="empty">Nothing here matches your filters. Try another country or turn off Top picks.</p>';
   return (jump && ss.length > 1 ? `<div class="jump">${ss.map(x => `<a href="#${p.id}" data-to="${p.id}-${x.i}">${esc(x.s.h)}</a>`).join("")}</div>` : "") +
     ss.map(x => `<section id="${p.id}-${x.i}"><h2${cls ? ' class="sub"' : ''}>${esc(x.s.h)}</h2>${x.s.note ? `<p class="note">${esc(x.s.note)}</p>` : ""}<ul>${x.items.map(item).join("")}</ul></section>`).join("");

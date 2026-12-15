@@ -125,7 +125,7 @@ window.FMHY_PAGES = [
    ["Steam Community Market","https://steamcommunity.com/market/","Sell trading cards and items you earn by playing, for Steam Wallet credit.","WW"]
   ]},
   { h: "Free-entry tournaments", items: [
-   ["Battlefy","https://battlefy.com","Esports tournaments, many free to enter with prize pools.","WW"]
+   ["Battlefy","https://battlefy.com","Esports tournaments, many free to enter with prize pools.","WW",1]
   ]}
  ]
 },
@@ -157,11 +157,11 @@ window.FMHY_PAGES = [
   ]},
   { h: "Card-linked and in-store offers", items: [
    ["Upside","https://www.upside.com","Cashback on fuel, groceries and restaurants.","US CA",1],
-   ["Joko","https://www.joko.com","French app with automatic cashback when you pay by card.","FR"],
+   ["Joko","https://www.joko.com","French app with automatic cashback when you pay by card.","FR",1],
    ["Airtime","https://airtime.co.uk","Formerly Airtime Rewards: shop with a linked card, get money off your phone bill.","UK"]
   ]},
   { h: "Coupon codes", items: [
-   ["RetailMeNot","https://www.retailmenot.com","Coupon codes for thousands of US stores.","US"],
+   ["RetailMeNot","https://www.retailmenot.com","Coupon codes for thousands of US stores.","US",1],
    ["Ma-Reduc","https://www.ma-reduc.com","French coupon codes, part of Poulpeo.","FR"],
    ["VoucherCodes","https://www.vouchercodes.co.uk","UK discount codes and restaurant deals.","UK"],
    ["Groupon","https://www.groupon.com","Discounted local activities and restaurants.","US CA"]
@@ -202,13 +202,13 @@ window.FMHY_PAGES = [
    ["Top Class Actions","https://topclassactions.com","Open US class-action settlements you can claim.","US"]
   ]},
   { h: "Bandwidth sharing", note: "Legal, but someone else's traffic leaves from your connection. Check your internet provider's terms and never run it on a work network.", items: [
-   ["Honeygain","https://www.honeygain.com","Shares unused internet bandwidth for small payouts.","WW"],
+   ["Honeygain","https://www.honeygain.com","Shares unused internet bandwidth for small payouts.","WW",1],
    ["Pawns.app","https://pawns.app","Bandwidth sharing plus surveys.","WW"],
    ["EarnApp","https://earnapp.com","Bandwidth sharing app by Bright Data.","WW"],
    ["PacketStream","https://packetstream.io","Peer-to-peer proxy network, paid per GB.","WW"]
   ]},
   { h: "Panels that measure your media use", items: [
-   ["Nielsen Computer and Mobile Panel","https://computermobilepanel.nielsen.com","Install the app, keep it running, earn monthly rewards.","US"]
+   ["Nielsen Computer and Mobile Panel","https://computermobilepanel.nielsen.com","Install the app, keep it running, earn monthly rewards.","US",1]
   ]}
  ]
 },
@@ -240,13 +240,13 @@ window.FMHY_PAGES = [
    ["Gumroad","https://gumroad.com","Sell digital downloads directly.","WW"]
   ]},
   { h: "Rent out what you own", items: [
-   ["Turo","https://turo.com","Rent out your car.","US CA UK AU FR"],
+   ["Turo","https://turo.com","Rent out your car.","US CA UK AU FR",1],
    ["JustPark","https://www.justpark.com","Rent out your driveway or parking space.","UK"],
    ["Neighbor","https://www.neighbor.com","Rent out storage space.","US"],
    ["Peerspace","https://www.peerspace.com","Rent your space for shoots and events.","US CA UK"]
   ]},
   { h: "Recycle for money", items: [
-   ["Back Market trade-in","https://www.backmarket.com","Get paid for old phones, tablets and laptops.","WW"],
+   ["Back Market trade-in","https://www.backmarket.com","Get paid for old phones, tablets and laptops.","WW",1],
    ["Recyclivre","https://www.recyclivre.com","French site that collects your old books for free and resells them.","FR"],
    ["Earth911 recycling search","https://search.earth911.com","Find places that pay for scrap metal and cans near you.","US"]
   ]}
@@ -274,26 +274,26 @@ window.FMHY_PAGES = [
   { h: "Writing, voice and translation", items: [
    ["Medium Partner Program","https://medium.com/partner-program","Get paid when members read your stories.","WW"],
    ["Textbroker","https://www.textbroker.com","Write articles for clients by the word.","US DE FR"],
-   ["Voices","https://www.voices.com","Voice-over jobs marketplace.","WW"],
+   ["Voices","https://www.voices.com","Voice-over jobs marketplace.","WW",1],
    ["Voice123","https://voice123.com","Voice actor job board.","WW"],
-   ["ProZ","https://www.proz.com","Biggest community for freelance translators.","WW"],
+   ["ProZ","https://www.proz.com","Biggest community for freelance translators.","WW",1],
    ["Smartcat","https://www.smartcat.com","Translation work platform.","WW"]
   ]},
   { h: "Local gigs", items: [
-   ["TaskRabbit","https://www.taskrabbit.com","Furniture assembly, moving help and odd jobs.","US UK CA FR DE"],
-   ["Rover","https://www.rover.com","Pet sitting and dog walking.","US CA UK EU"],
+   ["TaskRabbit","https://www.taskrabbit.com","Furniture assembly, moving help and odd jobs.","US UK CA FR DE",1],
+   ["Rover","https://www.rover.com","Pet sitting and dog walking.","US CA UK EU",1],
    ["Pawshake","https://www.pawshake.com","Pet sitting across Europe and Australia.","EU AU"],
    ["Care.com","https://www.care.com","Babysitting, pet care and senior care.","US CA UK"],
    ["Yoopies","https://yoopies.fr","Babysitting, tutoring and housekeeping in France.","FR"]
   ]},
   { h: "Delivery and driving", items: [
-   ["Uber","https://www.uber.com","Drive or deliver with Uber Eats on your own schedule.","WW"],
+   ["Uber","https://www.uber.com","Drive or deliver with Uber Eats on your own schedule.","WW",1],
    ["DoorDash","https://www.doordash.com","Food delivery in the US, Canada, Australia and more.","US CA AU"],
    ["Deliveroo","https://deliveroo.co.uk","Food delivery by bike, scooter or car.","UK FR EU"],
    ["Instacart","https://www.instacart.com","Shop and deliver groceries.","US CA"]
   ]},
   { h: "Creator programs", items: [
-   ["YouTube Partner Program","https://www.youtube.com/creators/","Earn from ads and memberships on your videos.","WW"],
+   ["YouTube Partner Program","https://www.youtube.com/creators/","Earn from ads and memberships on your videos.","WW",1],
    ["Twitch Affiliate","https://www.twitch.tv/creatorcamp/","Earn from subs and bits while streaming.","WW"],
    ["Substack","https://substack.com","Paid newsletters you write yourself.","WW"],
    ["Ko-fi","https://ko-fi.com","Tips, memberships and shop for creators.","WW"]
@@ -363,7 +363,7 @@ window.FMHY_PAGES = [
    ["Going","https://www.going.com","Cheap flight alerts by email, free plan available.","US"]
   ]},
   { h: "Fuel prices", items: [
-   ["GasBuddy","https://www.gasbuddy.com","Cheapest gas near you.","US CA"],
+   ["GasBuddy","https://www.gasbuddy.com","Cheapest gas near you.","US CA",1],
    ["Prix des carburants","https://www.prix-carburants.gouv.fr","Official French fuel price map.","FR",1],
    ["PetrolPrices","https://www.petrolprices.com","UK fuel price comparison.","UK"],
    ["clever-tanken","https://www.clever-tanken.de","German fuel prices.","DE"]
@@ -414,7 +414,7 @@ window.FMHY_PAGES = [
    ["Facebook Marketplace free","https://www.facebook.com/marketplace/","Filter by price 0 to see free items near you.","WW"]
   ]},
   { h: "Free samples", items: [
-   ["PINCHme","https://www.pinchme.com","Free full-size and sample products in exchange for feedback.","US"],
+   ["PINCHme","https://www.pinchme.com","Free full-size and sample products in exchange for feedback.","US",1],
    ["Sampler","https://sampler.io","Free samples from brands, matched to your profile.","US CA"],
    ["Sampleo","https://www.sampleo.com","Free product tests from brands in France.","FR"],
    ["r/freebies","https://www.reddit.com/r/freebies/","Daily free samples and offers posted by users.","WW"]
@@ -452,12 +452,12 @@ window.FMHY_PAGES = [
    ["LootScraper","https://github.com/eikowagenknecht/lootscraper","Free Telegram bot that posts new free games from every store.","WW"]
   ]},
   { h: "Deals on paid games", items: [
-   ["r/GameDeals","https://www.reddit.com/r/GameDeals/","The best game discounts posted daily.","WW"],
+   ["r/GameDeals","https://www.reddit.com/r/GameDeals/","The best game discounts posted daily.","WW",1],
    ["Humble Bundle","https://www.humblebundle.com","Pay-what-you-want bundles of games and books.","WW"],
    ["Fanatical","https://www.fanatical.com","Official game key store with frequent bundles.","WW"]
   ]},
   { h: "Free-to-play and mobile", items: [
-   ["FreeToGame","https://www.freetogame.com","Directory of the best free-to-play PC and browser games.","WW"],
+   ["FreeToGame","https://www.freetogame.com","Directory of the best free-to-play PC and browser games.","WW",1],
    ["r/googleplaydeals","https://www.reddit.com/r/googleplaydeals/","Paid Android apps and games temporarily free.","WW"],
    ["r/AppHookup","https://www.reddit.com/r/AppHookup/","iOS and Android app deals.","WW"]
   ]}
@@ -470,13 +470,13 @@ window.FMHY_PAGES = [
   { h: "Free streaming", items: [
    ["Arte.tv","https://www.arte.tv","Free films, documentaries and series in six languages.","EU FR DE",1],
    ["france.tv","https://www.france.tv","French public TV on demand.","FR"],
-   ["Pluto TV","https://pluto.tv","Free live channels and films with ads.","US UK FR DE EU"],
+   ["Pluto TV","https://pluto.tv","Free live channels and films with ads.","US UK FR DE EU",1],
    ["Tubi","https://tubitv.com","Large free film library with ads.","US CA AU UK"],
    ["Plex","https://www.plex.tv","Free ad-supported films and live TV.","WW"],
    ["Kanopy","https://www.kanopy.com","Free films with a library card.","US CA UK AU"]
   ]},
   { h: "Free music", items: [
-   ["Spotify Free","https://www.spotify.com","Free music with ads.","WW"],
+   ["Spotify Free","https://www.spotify.com","Free music with ads.","WW",1],
    ["Jamendo","https://www.jamendo.com","Free independent music.","WW"],
    ["Free Music Archive","https://freemusicarchive.org","Free, legal music downloads.","WW"]
   ]},
@@ -489,7 +489,7 @@ window.FMHY_PAGES = [
   ]},
   { h: "Free software", items: [
    ["AlternativeTo","https://alternativeto.net","Find free alternatives to paid software.","WW",1],
-   ["LibreOffice","https://www.libreoffice.org","Free office suite instead of Microsoft Office.","WW"],
+   ["LibreOffice","https://www.libreoffice.org","Free office suite instead of Microsoft Office.","WW",1],
    ["GIMP","https://www.gimp.org","Free image editor instead of Photoshop.","WW"],
    ["DaVinci Resolve","https://www.blackmagicdesign.com/products/davinciresolve","Professional video editor, free version.","WW"],
    ["Canva","https://www.canva.com","Free design tool for posters and social posts.","WW"]
@@ -502,7 +502,7 @@ window.FMHY_PAGES = [
  sections: [
   { h: "Online courses", items: [
    ["freeCodeCamp","https://www.freecodecamp.org","Learn to code for free, with certificates.","WW",1],
-   ["Khan Academy","https://www.khanacademy.org","Free lessons from maths to economics.","WW"],
+   ["Khan Academy","https://www.khanacademy.org","Free lessons from maths to economics.","WW",1],
    ["Coursera","https://www.coursera.org","University courses, many free to audit.","WW"],
    ["edX","https://www.edx.org","Free university courses to audit.","WW"],
    ["OpenClassrooms","https://openclassrooms.com","French online courses, many free.","FR"],
@@ -529,7 +529,7 @@ window.FMHY_PAGES = [
    ["Trustpilot","https://www.trustpilot.com","Read user reviews about payouts before you sign up.","WW"]
   ]},
   { h: "Getting paid", items: [
-   ["PayPal","https://www.paypal.com","Most sites pay through PayPal.","WW"],
+   ["PayPal","https://www.paypal.com","Most sites pay through PayPal.","WW",1],
    ["Wise","https://wise.com","Receive payments in foreign currencies with low fees.","WW",1],
    ["Toggl Track","https://toggl.com/track/","Time your tasks to know your real hourly rate.","WW"]
   ]},
