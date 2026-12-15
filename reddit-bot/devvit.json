@@ -1,0 +1,33 @@
+{
+  "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
+  "name": "fmhy-updates",
+  "server": {
+    "dir": "dist/server",
+    "entry": "index.cjs"
+  },
+  "permissions": {
+    "http": {
+      "enable": true,
+      "domains": ["freemoneyheckyeah.net"]
+    },
+    "redis": true,
+    "reddit": { "enable": true, "scope": "user" }
+  },
+  "scheduler": {
+    "tasks": {
+      "check-feed": {
+        "endpoint": "/internal/cron/check-feed",
+        "cron": "17 * * * *"
+      }
+    }
+  },
+  "triggers": {
+    "onAppInstall": "/internal/triggers/install"
+  },
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dev": {
+    "subreddit": "freemoneyheckyeah"
+  }
+}
