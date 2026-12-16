@@ -222,7 +222,7 @@ window.FMHY_PAGES = [
    ["Facebook Marketplace","https://www.facebook.com/marketplace/","Local buying and selling.","WW"],
    ["Leboncoin","https://www.leboncoin.fr","France's biggest classifieds site.","FR"],
    ["Depop","https://www.depop.com","Fashion resale app.","US UK AU EU"],
-   ["Poshmark","https://poshmark.com","Fashion resale marketplace.","US CA AU"],
+   ["Poshmark","https://poshmark.com","Fashion resale marketplace.","US CA"],
    ["Mercari","https://www.mercari.com","Sell items with simple shipping labels.","US"],
    ["musicMagpie","https://www.musicmagpie.co.uk","Sell tech, media and books by post.","UK"],
    ["Momox","https://www.momox.de","Sell books, games and clothes by scanning barcodes.","DE FR EU"],
@@ -283,7 +283,7 @@ window.FMHY_PAGES = [
    ["TaskRabbit","https://www.taskrabbit.com","Furniture assembly, moving help and odd jobs.","US UK CA FR DE",1],
    ["Rover","https://www.rover.com","Pet sitting and dog walking.","US CA UK EU",1],
    ["Pawshake","https://www.pawshake.com","Pet sitting across Europe and Australia.","EU AU"],
-   ["Care.com","https://www.care.com","Babysitting, pet care and senior care.","US CA UK"],
+   ["Care.com","https://www.care.com","Babysitting, pet care and senior care.","US CA UK AU EU"],
    ["Yoopies","https://yoopies.fr","Babysitting, tutoring and housekeeping in France.","FR"]
   ]},
   { h: "Delivery and driving", items: [
@@ -321,7 +321,7 @@ window.FMHY_PAGES = [
   { h: "Price comparison", items: [
    ["Idealo","https://www.idealo.fr","Price comparison in France, Germany and Europe.","FR DE EU",1],
    ["Ledenicheur","https://ledenicheur.fr","French price comparison with price history.","FR"],
-   ["PriceRunner","https://www.pricerunner.com","UK price comparison with history.","UK"],
+   ["PriceRunner","https://www.pricerunner.com","Price comparison with price history in the UK and 20 European countries.","UK EU"],
    ["Geizhals","https://geizhals.de","Detailed German price comparison, great for tech.","DE"],
    ["PCPartPicker","https://pcpartpicker.com","Cheapest prices for PC parts in many countries.","WW"]
   ]},
@@ -360,20 +360,22 @@ window.FMHY_PAGES = [
    ["Google Flights","https://www.google.com/travel/flights","Fast flight search with price tracking and date grids.","WW",1],
    ["Skyscanner","https://www.skyscanner.net","Search everywhere to find the cheapest destination.","WW"],
    ["Kayak","https://www.kayak.com","Flight, hotel and car comparison with price alerts.","WW"],
-   ["Going","https://www.going.com","Cheap flight alerts by email, free plan available.","US"]
+   ["Going","https://www.going.com","Cheap flight alerts by email, free plan available.","US"],
+   ["Secret Flying","https://www.secretflying.com","Error fares and flash flight deals worldwide since 2014. Free plan.","WW"]
   ]},
   { h: "Fuel prices", items: [
    ["GasBuddy","https://www.gasbuddy.com","Cheapest gas near you.","US CA",1],
    ["Prix des carburants","https://www.prix-carburants.gouv.fr","Official French fuel price map.","FR",1],
    ["PetrolPrices","https://www.petrolprices.com","UK fuel price comparison.","UK"],
-   ["clever-tanken","https://www.clever-tanken.de","German fuel prices.","DE"]
+   ["clever-tanken","https://www.clever-tanken.de","German fuel prices.","DE"],
+   ["PetrolSpy","https://petrolspy.com.au","Live fuel prices across Australia.","AU"]
   ]},
   { h: "Cheaper trips", items: [
    ["BlaBlaCar","https://www.blablacar.com","Share car rides and costs between cities.","EU UK WW",1],
    ["FlixBus","https://www.flixbus.com","Cheap long-distance buses.","EU US"],
    ["Trainline","https://www.thetrainline.com","Compare train tickets across Europe.","EU UK"],
    ["Couchers","https://couchers.org","Free, non-profit way to stay with locals while travelling.","WW"],
-   ["Trusted Housesitters","https://www.trustedhousesitters.com","Free stays in exchange for looking after pets.","WW"]
+   ["Trusted Housesitters","https://www.trustedhousesitters.com","Free stays in exchange for looking after pets. The membership is paid.","WW"]
   ]},
   { h: "Compensation and refunds", items: [
    ["EU air passenger rights","https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm","Up to €600 for delays and cancellations. Claim from the airline for free.","EU UK",1],
@@ -531,6 +533,7 @@ window.FMHY_PAGES = [
   { h: "Getting paid", items: [
    ["PayPal","https://www.paypal.com","Most sites pay through PayPal.","WW",1],
    ["Wise","https://wise.com","Receive payments in foreign currencies with low fees.","WW",1],
+   ["Payoneer","https://www.payoneer.com","Get paid by freelance platforms and foreign clients.","WW"],
    ["Toggl Track","https://toggl.com/track/","Time your tasks to know your real hourly rate.","WW"]
   ]},
   { h: "Communities and deal trackers", items: [
@@ -541,8 +544,11 @@ window.FMHY_PAGES = [
    ["MoneySavingExpert","https://www.moneysavingexpert.com","Bank switching bonuses and money tips.","UK"]
   ]},
   { h: "Taxes", note: "Small online earnings can still be taxable. Check your own country's rules.", items: [
-   ["IRS gig economy tax center","https://www.irs.gov/businesses/gig-economy-tax-center","US tax rules for side income.","US"],
-   ["HMRC trading allowance","https://www.gov.uk/guidance/tax-free-allowances-on-property-and-trading-income","UK £1,000 tax-free allowance for side income.","UK"]
+   ["IRS gig economy tax center","https://www.irs.gov/businesses/gig-economy-tax-center","US tax rules for side income.","US",1],
+   ["HMRC trading allowance","https://www.gov.uk/guidance/tax-free-allowances-on-property-and-trading-income","UK £1,000 tax-free allowance for side income.","UK"],
+   ["impots.gouv.fr: revenus des plateformes","https://www.impots.gouv.fr/particulier/questions/comment-declarer-mes-revenus-issus-de-leconomie-collaborative","French rules: occasional second-hand sales are usually tax-free, other platform income is not.","FR"],
+   ["CRA: platform economy","https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/platform-economy.html","Canadian tax rules for gig and platform income.","CA"],
+   ["ATO: sharing economy","https://www.ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/sharing-economy-and-tax","Australian tax rules for gig and sharing income.","AU"]
   ]}
  ]
 }
@@ -576,6 +582,7 @@ window.FMHY_AVOID = {
 
 /* Changelog shown on the What's new page. Newest first. */
 window.FMHY_NEWS = [
+ ["2026-12-16","Added Secret Flying, PetrolSpy (Australia), Payoneer and official tax guides for France, Canada and Australia. Fixed countries for Poshmark (now US and Canada only), Care.com and PriceRunner."],
  ["2026-12-15","Full review of the directory. Removed Amazon Mechanical Turk (closed 30 September 2026), Cashrewards (closed 2025), Freecash (pulled from app stores in April 2026), Decluttr US, Streetbees, Field Agent, Trymata, Testapic and Getaround US. Updated Appen Experts, Tryber, Airtime and TELUS links."],
  ["2026-12-15","New pages: Deals and price tracking, Food and groceries, Travel and transport, Bills and benefits, Free stuff, Free games, Free films, music and books, Free learning."]
 ];
