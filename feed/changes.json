@@ -1,1 +1,72 @@
-{ "site": "https://freemoneyheckyeah.net", "updates": [] }
+{
+ "site": "https://freemoneyheckyeah.net",
+ "updates": [
+  {
+   "id": "2026-12-16T06-57-05-941Z",
+   "date": "2026-12-16",
+   "added": [
+    {
+     "name": "Secret Flying",
+     "url": "https://www.secretflying.com",
+     "desc": "Error fares and flash flight deals worldwide since 2014. Free plan.",
+     "regions": "WW",
+     "star": false,
+     "page": "Travel and transport",
+     "section": "Cheap flights",
+     "link": "https://freemoneyheckyeah.net/#travel"
+    },
+    {
+     "name": "PetrolSpy",
+     "url": "https://petrolspy.com.au",
+     "desc": "Live fuel prices across Australia.",
+     "regions": "AU",
+     "star": false,
+     "page": "Travel and transport",
+     "section": "Fuel prices",
+     "link": "https://freemoneyheckyeah.net/#travel"
+    },
+    {
+     "name": "Payoneer",
+     "url": "https://www.payoneer.com",
+     "desc": "Get paid by freelance platforms and foreign clients.",
+     "regions": "WW",
+     "star": false,
+     "page": "Tools and guides",
+     "section": "Getting paid",
+     "link": "https://freemoneyheckyeah.net/#tools"
+    },
+    {
+     "name": "impots.gouv.fr: revenus des plateformes",
+     "url": "https://www.impots.gouv.fr/particulier/questions/comment-declarer-mes-revenus-issus-de-leconomie-collaborative",
+     "desc": "French rules: occasional second-hand sales are usually tax-free, other platform income is not.",
+     "regions": "FR",
+     "star": false,
+     "page": "Tools and guides",
+     "section": "Taxes",
+     "link": "https://freemoneyheckyeah.net/#tools"
+    },
+    {
+     "name": "CRA: platform economy",
+     "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/platform-economy.html",
+     "desc": "Canadian tax rules for gig and platform income.",
+     "regions": "CA",
+     "star": false,
+     "page": "Tools and guides",
+     "section": "Taxes",
+     "link": "https://freemoneyheckyeah.net/#tools"
+    },
+    {
+     "name": "ATO: sharing economy",
+     "url": "https://www.ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/sharing-economy-and-tax",
+     "desc": "Australian tax rules for gig and sharing income.",
+     "regions": "AU",
+     "star": false,
+     "page": "Tools and guides",
+     "section": "Taxes",
+     "link": "https://freemoneyheckyeah.net/#tools"
+    }
+   ],
+   "removed": []
+  }
+ ]
+}
