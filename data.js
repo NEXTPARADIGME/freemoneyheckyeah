@@ -152,7 +152,7 @@ window.FMHY_PAGES = [
    ["Ibotta","https://ibotta.com","Cashback on groceries and in-store offers.","US"],
    ["Receipt Hog","https://www.receipthog.com","Coins for scanning receipts, paid by PayPal.","US"],
    ["Checkout 51","https://www.checkout51.com","Weekly grocery offers paid as cashback.","US CA"],
-   ["Caddle","https://www.caddle.ca","Canadian app with receipts, surveys and offers.","CA"],
+   ["Caddle","https://getcaddle.com","Canadian app with receipts, surveys and offers.","CA"],
    ["Shopmium","https://www.shopmium.com","Cashback on specific supermarket products.","FR UK US EU"]
   ]},
   { h: "Card-linked and in-store offers", items: [
@@ -475,7 +475,12 @@ window.FMHY_PAGES = [
    ["Pluto TV","https://pluto.tv","Free live channels and films with ads.","US UK FR DE EU",1],
    ["Tubi","https://tubitv.com","Large free film library with ads.","US CA AU UK"],
    ["Plex","https://www.plex.tv","Free ad-supported films and live TV.","WW"],
-   ["Kanopy","https://www.kanopy.com","Free films with a library card.","US CA UK AU"]
+   ["Kanopy","https://www.kanopy.com","Free films with a library card.","US CA UK AU"],
+   ["ITVX","https://www.itv.com/watch","Free British TV and films with ads.","UK"],
+   ["ARD Mediathek","https://www.ardmediathek.de","German public TV on demand, free.","DE"],
+   ["CBC Gem","https://gem.cbc.ca","Canadian public TV, free with ads.","CA"],
+   ["ABC iview","https://iview.abc.net.au","Australian public TV on demand, free.","AU"],
+   ["SBS On Demand","https://www.sbs.com.au/ondemand","Free Australian streaming of shows, films and sport.","AU"]
   ]},
   { h: "Free music", items: [
    ["Spotify Free","https://www.spotify.com","Free music with ads.","WW",1],
@@ -487,14 +492,19 @@ window.FMHY_PAGES = [
    ["Internet Archive","https://archive.org","Free library of books, films and software.","WW"],
    ["Libby","https://libbyapp.com","Borrow e-books and audiobooks with a library card.","WW"],
    ["Gallica","https://gallica.bnf.fr","The French national library's free digital collection.","FR"],
-   ["LibriVox","https://librivox.org","Free public-domain audiobooks.","WW"]
+   ["LibriVox","https://librivox.org","Free public-domain audiobooks.","WW"],
+   ["Standard Ebooks","https://standardebooks.org","Beautifully formatted public-domain e-books, free.","WW"]
   ]},
   { h: "Free software", items: [
    ["AlternativeTo","https://alternativeto.net","Find free alternatives to paid software.","WW",1],
    ["LibreOffice","https://www.libreoffice.org","Free office suite instead of Microsoft Office.","WW",1],
    ["GIMP","https://www.gimp.org","Free image editor instead of Photoshop.","WW"],
    ["DaVinci Resolve","https://www.blackmagicdesign.com/products/davinciresolve","Professional video editor, free version.","WW"],
-   ["Canva","https://www.canva.com","Free design tool for posters and social posts.","WW"]
+   ["Canva","https://www.canva.com","Free design tool for posters and social posts.","WW"],
+   ["Inkscape","https://inkscape.org","Free vector design tool instead of Illustrator.","WW"],
+   ["Blender","https://www.blender.org","Free 3D modelling, animation and video editing.","WW"],
+   ["Audacity","https://www.audacityteam.org","Free audio recorder and editor.","WW"],
+   ["OBS Studio","https://obsproject.com","Free screen recording and live streaming.","WW"]
   ]}
  ]
 },
@@ -507,10 +517,13 @@ window.FMHY_PAGES = [
    ["Khan Academy","https://www.khanacademy.org","Free lessons from maths to economics.","WW",1],
    ["Coursera","https://www.coursera.org","University courses, many free to audit.","WW"],
    ["edX","https://www.edx.org","Free university courses to audit.","WW"],
-   ["OpenClassrooms","https://openclassrooms.com","French online courses, many free.","FR"],
+   ["OpenClassrooms","https://openclassrooms.edu","French online courses, many free.","FR"],
    ["FUN MOOC","https://www.fun-mooc.fr","Free courses from French universities.","FR"],
    ["Google Skillshop","https://skillshop.withgoogle.com","Free Google Ads and Analytics certificates.","WW"],
-   ["HubSpot Academy","https://academy.hubspot.com","Free marketing and sales certificates.","WW"]
+   ["HubSpot Academy","https://academy.hubspot.com","Free marketing and sales certificates.","WW"],
+   ["CS50","https://www.edx.org/cs50","Harvard's famous intro to computer science, free.","WW"],
+   ["MIT OpenCourseWare","https://ocw.mit.edu","Free MIT course materials, no sign-up needed.","WW"],
+   ["Microsoft Learn","https://learn.microsoft.com/training/","Free training for Microsoft and Azure certifications.","WW"]
   ]},
   { h: "Languages", items: [
    ["Duolingo","https://www.duolingo.com","Free language lessons.","WW",1],
@@ -582,6 +595,7 @@ window.FMHY_AVOID = {
 
 /* Changelog shown on the What's new page. Newest first. */
 window.FMHY_NEWS = [
+ ["2026-12-17","Added free TV services (ITVX, ARD Mediathek, CBC Gem, ABC iview, SBS On Demand), free software (Inkscape, Blender, Audacity, OBS Studio), free courses (CS50, MIT OpenCourseWare, Microsoft Learn) and Standard Ebooks. Updated the Caddle and OpenClassrooms links."],
  ["2026-12-16","Added Secret Flying, PetrolSpy (Australia), Payoneer and official tax guides for France, Canada and Australia. Fixed countries for Poshmark (now US and Canada only), Care.com and PriceRunner."],
  ["2026-12-15","Full review of the directory. Removed Amazon Mechanical Turk (closed 30 September 2026), Cashrewards (closed 2025), Freecash (pulled from app stores in April 2026), Decluttr US, Streetbees, Field Agent, Trymata, Testapic and Getaround US. Updated Appen Experts, Tryber, Airtime and TELUS links."],
  ["2026-12-15","New pages: Deals and price tracking, Food and groceries, Travel and transport, Bills and benefits, Free stuff, Free games, Free films, music and books, Free learning."]
