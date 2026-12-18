@@ -54,7 +54,7 @@ window.FMHY_PAGES = [
    ["Neevo","https://neevo.ai","Voice, image and text data tasks by Defined.ai.","WW"],
    ["OneForma","https://www.oneforma.com","Language, transcription and annotation projects.","WW"]
   ]},
-  { h: "AI training and data annotation", note: "You rate or write answers to help train AI models. Expect an unpaid assessment first.", items: [
+  { h: "AI training and data annotation", note: "You rate or write answers to help train AI models. Expect an unpaid assessment first. Projects can end suddenly and pay rates change often, so do not rely on one platform.", items: [
    ["DataAnnotation","https://www.dataannotation.tech","Writing and coding tasks to train chatbots, paid hourly.","US UK CA AU",1],
    ["Outlier","https://outlier.ai","AI training projects for generalists and experts. Took over from Remotasks.","WW"],
    ["Alignerr","https://www.alignerr.com","Expert AI training work in many subjects.","WW"],
@@ -341,6 +341,7 @@ window.FMHY_PAGES = [
    ["Phenix","https://www.wearephenix.com","French anti-waste baskets from supermarkets and shops.","FR EU"],
    ["Karma","https://karma.life","Discounted surplus food in Sweden, the UK and France.","UK FR EU"],
    ["Flashfood","https://www.flashfood.com","Discounted groceries close to their best-before date.","US CA"],
+   ["foodsharing","https://foodsharing.de","Non-profit network to collect and share surplus food for free in Germany, Austria and Switzerland.","DE EU"],
    ["Olio","https://olioapp.com","Neighbours and shops give away spare food for free.","UK WW"]
   ]},
   { h: "Grocery offers", items: [
@@ -348,6 +349,7 @@ window.FMHY_PAGES = [
    ["Fetch","https://fetch.com","Points on every grocery receipt.","US"],
    ["Checkout 51","https://www.checkout51.com","Weekly grocery cashback offers.","US CA"],
    ["Flipp","https://flipp.com","All the weekly supermarket flyers in one app.","US CA"],
+   ["Trolley.co.uk","https://www.trolley.co.uk","Free UK supermarket price comparison across 14+ stores.","UK"],
    ["Bonial","https://www.bonial.fr","Supermarket catalogues and promotions in France.","FR"]
   ]}
  ]
@@ -595,6 +597,7 @@ window.FMHY_AVOID = {
 
 /* Changelog shown on the What's new page. Newest first. */
 window.FMHY_NEWS = [
+ ["2026-12-18","Added foodsharing (Germany, Austria, Switzerland) and Trolley.co.uk (UK supermarket price comparison). Added a warning that AI training projects can end suddenly."],
  ["2026-12-17","Added free TV services (ITVX, ARD Mediathek, CBC Gem, ABC iview, SBS On Demand), free software (Inkscape, Blender, Audacity, OBS Studio), free courses (CS50, MIT OpenCourseWare, Microsoft Learn) and Standard Ebooks. Updated the Caddle and OpenClassrooms links."],
  ["2026-12-16","Added Secret Flying, PetrolSpy (Australia), Payoneer and official tax guides for France, Canada and Australia. Fixed countries for Poshmark (now US and Canada only), Care.com and PriceRunner."],
  ["2026-12-15","Full review of the directory. Removed Amazon Mechanical Turk (closed 30 September 2026), Cashrewards (closed 2025), Freecash (pulled from app stores in April 2026), Decluttr US, Streetbees, Field Agent, Trymata, Testapic and Getaround US. Updated Appen Experts, Tryber, Airtime and TELUS links."],
