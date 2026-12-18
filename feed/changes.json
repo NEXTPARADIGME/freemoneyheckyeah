@@ -2,6 +2,33 @@
  "site": "https://freemoneyheckyeah.net",
  "updates": [
   {
+   "id": "2026-12-18T06-52-47-675Z",
+   "date": "2026-12-18",
+   "added": [
+    {
+     "name": "foodsharing",
+     "url": "https://foodsharing.de",
+     "desc": "Non-profit network to collect and share surplus food for free in Germany, Austria and Switzerland.",
+     "regions": "DE EU",
+     "star": false,
+     "page": "Food and groceries",
+     "section": "Anti-waste food",
+     "link": "https://freemoneyheckyeah.net/#food"
+    },
+    {
+     "name": "Trolley.co.uk",
+     "url": "https://www.trolley.co.uk",
+     "desc": "Free UK supermarket price comparison across 14+ stores.",
+     "regions": "UK",
+     "star": false,
+     "page": "Food and groceries",
+     "section": "Grocery offers",
+     "link": "https://freemoneyheckyeah.net/#food"
+    }
+   ],
+   "removed": []
+  },
+  {
    "id": "2026-12-17T06-53-10-682Z",
    "date": "2026-12-17",
    "added": [
