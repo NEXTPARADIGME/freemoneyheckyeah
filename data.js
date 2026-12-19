@@ -145,7 +145,7 @@ window.FMHY_PAGES = [
    ["eBuyClub","https://www.ebuyclub.com","French cashback and vouchers.","FR"],
    ["Shoop","https://www.shoop.de","German cashback portal.","DE"],
    ["Payback","https://www.payback.de","Loyalty points across many shops in Germany and other countries.","DE EU"],
-   ["ShopBack","https://www.shopback.com","Cashback across Southeast Asia, Taiwan and Australia.","AS AU"]
+   ["ShopBack","https://www.shopback.com","Cashback across Southeast Asia, Taiwan, Australia and the US.","AS AU US"]
   ]},
   { h: "Receipt scanning apps", items: [
    ["Fetch","https://fetch.com","Scan any grocery receipt for points. Very easy to use.","US",1],
@@ -224,7 +224,9 @@ window.FMHY_PAGES = [
    ["Depop","https://www.depop.com","Fashion resale app.","US UK AU EU"],
    ["Poshmark","https://poshmark.com","Fashion resale marketplace.","US CA"],
    ["Mercari","https://www.mercari.com","Sell items with simple shipping labels.","US"],
+   ["Swappa","https://swappa.com","Sell your used phone directly to buyers, low 3% fee.","US"],
    ["musicMagpie","https://www.musicmagpie.co.uk","Sell tech, media and books by post.","UK"],
+   ["World of Books Sell","https://sell.worldofbooks.com/en-gb","Formerly Ziffit. Scan barcodes of books, CDs and games, send them free.","UK"],
    ["Momox","https://www.momox.de","Sell books, games and clothes by scanning barcodes.","DE FR EU"],
    ["Gazelle","https://www.gazelle.com","Sell used phones and tablets.","US"],
    ["ThredUp","https://www.thredup.com","Send a bag of clothes, they sell it for you.","US"]
@@ -233,6 +235,7 @@ window.FMHY_PAGES = [
    ["Adobe Stock Contributor","https://contributor.stock.adobe.com","Sell photos, videos and illustrations.","WW",1],
    ["Shutterstock Contributor","https://submit.shutterstock.com","Earn royalties on stock images.","WW"],
    ["Alamy","https://www.alamy.com","Stock agency with a high commission share.","WW"],
+   ["Pond5","https://www.pond5.com","Sell stock video clips, music and sound effects.","WW"],
    ["Redbubble","https://www.redbubble.com","Upload designs, they print and ship products.","WW"],
    ["TeePublic","https://www.teepublic.com","Print-on-demand shirts and stickers.","WW"],
    ["Spreadshirt","https://www.spreadshirt.com","Print-on-demand marketplace and shop builder.","WW"],
@@ -241,11 +244,13 @@ window.FMHY_PAGES = [
   ]},
   { h: "Rent out what you own", items: [
    ["Turo","https://turo.com","Rent out your car.","US CA UK AU FR",1],
+   ["Airbnb","https://www.airbnb.com/host/homes","Rent out a spare room or your home while you travel.","WW"],
    ["JustPark","https://www.justpark.com","Rent out your driveway or parking space.","UK"],
    ["Neighbor","https://www.neighbor.com","Rent out storage space.","US"],
    ["Peerspace","https://www.peerspace.com","Rent your space for shoots and events.","US CA UK"]
   ]},
   { h: "Recycle for money", items: [
+   ["ecoATM","https://www.ecoatm.com","Kiosks in supermarkets that pay cash for old phones on the spot.","US CA"],
    ["Back Market trade-in","https://www.backmarket.com","Get paid for old phones, tablets and laptops.","WW",1],
    ["Recyclivre","https://www.recyclivre.com","French site that collects your old books for free and resells them.","FR"],
    ["Earth911 recycling search","https://search.earth911.com","Find places that pay for scrap metal and cans near you.","US"]
@@ -269,7 +274,8 @@ window.FMHY_PAGES = [
    ["italki","https://www.italki.com","Language teaching marketplace.","WW"],
    ["Cambly","https://www.cambly.com","Casual English conversation with learners.","WW"],
    ["Superprof","https://www.superprof.com","Find private students online or locally.","WW"],
-   ["Wyzant","https://www.wyzant.com","US tutoring marketplace.","US"]
+   ["Wyzant","https://www.wyzant.com","US tutoring marketplace.","US"],
+   ["Stuvia","https://www.stuvia.com","Sell your study notes and summaries to other students.","EU UK US CA"]
   ]},
   { h: "Writing, voice and translation", items: [
    ["Medium Partner Program","https://medium.com/partner-program","Get paid when members read your stories.","WW"],
@@ -284,7 +290,11 @@ window.FMHY_PAGES = [
    ["Rover","https://www.rover.com","Pet sitting and dog walking.","US CA UK EU",1],
    ["Pawshake","https://www.pawshake.com","Pet sitting across Europe and Australia.","EU AU"],
    ["Care.com","https://www.care.com","Babysitting, pet care and senior care.","US CA UK AU EU"],
-   ["Yoopies","https://yoopies.fr","Babysitting, tutoring and housekeeping in France.","FR"]
+   ["Yoopies","https://yoopies.fr","Babysitting, tutoring and housekeeping in France.","FR"],
+   ["Instawork","https://www.instawork.com","Book paid shifts in warehouses, events and restaurants.","US CA"],
+   ["Indeed Flex","https://www.indeedflex.com","Temporary shifts booked in an app, run by Indeed.","US UK"],
+   ["Brigad","https://www.brigad.co","One-off shifts for freelance hospitality and care workers.","FR UK"],
+   ["StaffMe","https://www.staffme.fr","Short paid missions for students in France.","FR"]
   ]},
   { h: "Delivery and driving", items: [
    ["Uber","https://www.uber.com","Drive or deliver with Uber Eats on your own schedule.","WW",1],
@@ -296,7 +306,8 @@ window.FMHY_PAGES = [
    ["YouTube Partner Program","https://www.youtube.com/creators/","Earn from ads and memberships on your videos.","WW",1],
    ["Twitch Affiliate","https://www.twitch.tv/creatorcamp/","Earn from subs and bits while streaming.","WW"],
    ["Substack","https://substack.com","Paid newsletters you write yourself.","WW"],
-   ["Ko-fi","https://ko-fi.com","Tips, memberships and shop for creators.","WW"]
+   ["Ko-fi","https://ko-fi.com","Tips, memberships and shop for creators.","WW"],
+   ["Patreon","https://www.patreon.com","Monthly memberships from your fans.","WW"]
   ]}
  ]
 },
@@ -597,6 +608,7 @@ window.FMHY_AVOID = {
 
 /* Changelog shown on the What's new page. Newest first. */
 window.FMHY_NEWS = [
+ ["2026-12-19","Added Swappa, World of Books Sell (formerly Ziffit), ecoATM, Airbnb hosting, Pond5, Instawork, Indeed Flex, Brigad, StaffMe, Stuvia and Patreon. ShopBack now also listed for the US."],
  ["2026-12-18","Added foodsharing (Germany, Austria, Switzerland) and Trolley.co.uk (UK supermarket price comparison). Added a warning that AI training projects can end suddenly."],
  ["2026-12-17","Added free TV services (ITVX, ARD Mediathek, CBC Gem, ABC iview, SBS On Demand), free software (Inkscape, Blender, Audacity, OBS Studio), free courses (CS50, MIT OpenCourseWare, Microsoft Learn) and Standard Ebooks. Updated the Caddle and OpenClassrooms links."],
  ["2026-12-16","Added Secret Flying, PetrolSpy (Australia), Payoneer and official tax guides for France, Canada and Australia. Fixed countries for Poshmark (now US and Canada only), Care.com and PriceRunner."],
