@@ -1,4 +1,4 @@
-# fmhy-updates: the r/freemoneyheckyeah bot
+# freemoneyheckyeahbot: the r/freemoneyheckyeah bot
 
 A small [Devvit](https://developers.reddit.com) app (Reddit's official platform for subreddit apps).
 Installed on r/freemoneyheckyeah, it checks the site's change feed every hour and posts each new update:
