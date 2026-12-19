@@ -2,6 +2,123 @@
  "site": "https://freemoneyheckyeah.net",
  "updates": [
   {
+   "id": "2026-12-19T06-53-03-194Z",
+   "date": "2026-12-19",
+   "added": [
+    {
+     "name": "Swappa",
+     "url": "https://swappa.com",
+     "desc": "Sell your used phone directly to buyers, low 3% fee.",
+     "regions": "US",
+     "star": false,
+     "page": "Sell and rent",
+     "section": "Sell second-hand",
+     "link": "https://freemoneyheckyeah.net/#sell"
+    },
+    {
+     "name": "World of Books Sell",
+     "url": "https://sell.worldofbooks.com/en-gb",
+     "desc": "Formerly Ziffit. Scan barcodes of books, CDs and games, send them free.",
+     "regions": "UK",
+     "star": false,
+     "page": "Sell and rent",
+     "section": "Sell second-hand",
+     "link": "https://freemoneyheckyeah.net/#sell"
+    },
+    {
+     "name": "Pond5",
+     "url": "https://www.pond5.com",
+     "desc": "Sell stock video clips, music and sound effects.",
+     "regions": "WW",
+     "star": false,
+     "page": "Sell and rent",
+     "section": "Sell photos and designs",
+     "link": "https://freemoneyheckyeah.net/#sell"
+    },
+    {
+     "name": "Airbnb",
+     "url": "https://www.airbnb.com/host/homes",
+     "desc": "Rent out a spare room or your home while you travel.",
+     "regions": "WW",
+     "star": false,
+     "page": "Sell and rent",
+     "section": "Rent out what you own",
+     "link": "https://freemoneyheckyeah.net/#sell"
+    },
+    {
+     "name": "ecoATM",
+     "url": "https://www.ecoatm.com",
+     "desc": "Kiosks in supermarkets that pay cash for old phones on the spot.",
+     "regions": "US CA",
+     "star": false,
+     "page": "Sell and rent",
+     "section": "Recycle for money",
+     "link": "https://freemoneyheckyeah.net/#sell"
+    },
+    {
+     "name": "Stuvia",
+     "url": "https://www.stuvia.com",
+     "desc": "Sell your study notes and summaries to other students.",
+     "regions": "EU UK US CA",
+     "star": false,
+     "page": "Gigs and freelance",
+     "section": "Teaching and tutoring",
+     "link": "https://freemoneyheckyeah.net/#gigs"
+    },
+    {
+     "name": "Instawork",
+     "url": "https://www.instawork.com",
+     "desc": "Book paid shifts in warehouses, events and restaurants.",
+     "regions": "US CA",
+     "star": false,
+     "page": "Gigs and freelance",
+     "section": "Local gigs",
+     "link": "https://freemoneyheckyeah.net/#gigs"
+    },
+    {
+     "name": "Indeed Flex",
+     "url": "https://www.indeedflex.com",
+     "desc": "Temporary shifts booked in an app, run by Indeed.",
+     "regions": "US UK",
+     "star": false,
+     "page": "Gigs and freelance",
+     "section": "Local gigs",
+     "link": "https://freemoneyheckyeah.net/#gigs"
+    },
+    {
+     "name": "Brigad",
+     "url": "https://www.brigad.co",
+     "desc": "One-off shifts for freelance hospitality and care workers.",
+     "regions": "FR UK",
+     "star": false,
+     "page": "Gigs and freelance",
+     "section": "Local gigs",
+     "link": "https://freemoneyheckyeah.net/#gigs"
+    },
+    {
+     "name": "StaffMe",
+     "url": "https://www.staffme.fr",
+     "desc": "Short paid missions for students in France.",
+     "regions": "FR",
+     "star": false,
+     "page": "Gigs and freelance",
+     "section": "Local gigs",
+     "link": "https://freemoneyheckyeah.net/#gigs"
+    },
+    {
+     "name": "Patreon",
+     "url": "https://www.patreon.com",
+     "desc": "Monthly memberships from your fans.",
+     "regions": "WW",
+     "star": false,
+     "page": "Gigs and freelance",
+     "section": "Creator programs",
+     "link": "https://freemoneyheckyeah.net/#gigs"
+    }
+   ],
+   "removed": []
+  },
+  {
    "id": "2026-12-18T06-52-47-675Z",
    "date": "2026-12-18",
    "added": [
