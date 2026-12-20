@@ -183,7 +183,7 @@ window.FMHY_PAGES = [
    ["Charity Miles","https://charitymiles.org","Every walk or run earns money for a charity you pick.","WW"]
   ]},
   { h: "Health and research", items: [
-   ["Achievement by Evidation","https://www.myachievement.com","Points for healthy activity and health studies.","US",1],
+   ["Evidation","https://my.evidation.com","Formerly Achievement. Points for healthy activity and health studies, paid out in cash.","US",1],
    ["Paceline","https://paceline.fit","Rewards for weekly exercise tracked with a wearable.","US"]
   ]}
  ]
@@ -218,16 +218,17 @@ window.FMHY_PAGES = [
  sections: [
   { h: "Sell second-hand", items: [
    ["Vinted","https://www.vinted.com","Clothes and more, no seller fees.","EU UK",1],
-   ["eBay","https://www.ebay.com","Sell almost anything worldwide.","WW",1],
+   ["eBay","https://www.ebay.com","Sell almost anything worldwide. No selling fees for private sellers in the UK.","WW",1],
    ["Facebook Marketplace","https://www.facebook.com/marketplace/","Local buying and selling.","WW"],
    ["Leboncoin","https://www.leboncoin.fr","France's biggest classifieds site.","FR"],
-   ["Depop","https://www.depop.com","Fashion resale app.","US UK AU EU"],
+   ["Depop","https://www.depop.com","Fashion resale app. No selling fees in the UK, US and Australia, buyers pay a small fee.","US UK AU EU"],
    ["Poshmark","https://poshmark.com","Fashion resale marketplace.","US CA"],
    ["Mercari","https://www.mercari.com","Sell items with simple shipping labels.","US"],
    ["Swappa","https://swappa.com","Sell your used phone directly to buyers, low 3% fee.","US"],
    ["musicMagpie","https://www.musicmagpie.co.uk","Sell tech, media and books by post.","UK"],
    ["World of Books Sell","https://sell.worldofbooks.com/en-gb","Formerly Ziffit. Scan barcodes of books, CDs and games, send them free.","UK"],
    ["Momox","https://www.momox.de","Sell books, games and clothes by scanning barcodes.","DE FR EU"],
+   ["reBuy","https://www.rebuy.de/verkaufen","Sell used phones, tech, books and games by post.","DE"],
    ["Gazelle","https://www.gazelle.com","Sell used phones and tablets.","US"],
    ["ThredUp","https://www.thredup.com","Send a bag of clothes, they sell it for you.","US"]
   ]},
@@ -247,7 +248,7 @@ window.FMHY_PAGES = [
    ["Airbnb","https://www.airbnb.com/host/homes","Rent out a spare room or your home while you travel.","WW"],
    ["JustPark","https://www.justpark.com","Rent out your driveway or parking space.","UK"],
    ["Neighbor","https://www.neighbor.com","Rent out storage space.","US"],
-   ["Peerspace","https://www.peerspace.com","Rent your space for shoots and events.","US CA UK"]
+   ["Peerspace","https://www.peerspace.com","Rent your space for shoots and events.","US CA UK AU DE FR EU"]
   ]},
   { h: "Recycle for money", items: [
    ["ecoATM","https://www.ecoatm.com","Kiosks in supermarkets that pay cash for old phones on the spot.","US CA"],
@@ -274,6 +275,7 @@ window.FMHY_PAGES = [
    ["italki","https://www.italki.com","Language teaching marketplace.","WW"],
    ["Cambly","https://www.cambly.com","Casual English conversation with learners.","WW"],
    ["Superprof","https://www.superprof.com","Find private students online or locally.","WW"],
+   ["Outschool","https://teach.outschool.com/getting-started/","Teach small online classes to kids on any subject you know well. No teaching diploma needed.","US CA UK AU"],
    ["Wyzant","https://www.wyzant.com","US tutoring marketplace.","US"],
    ["Stuvia","https://www.stuvia.com","Sell your study notes and summaries to other students.","EU UK US CA"]
   ]},
@@ -288,7 +290,7 @@ window.FMHY_PAGES = [
   { h: "Local gigs", items: [
    ["TaskRabbit","https://www.taskrabbit.com","Furniture assembly, moving help and odd jobs.","US UK CA FR DE",1],
    ["Rover","https://www.rover.com","Pet sitting and dog walking.","US CA UK EU",1],
-   ["Pawshake","https://www.pawshake.com","Pet sitting across Europe and Australia.","EU AU"],
+   ["Pawshake","https://www.pawshake.com","Pet sitting in 20 countries across Europe, Australia, Canada and Asia.","EU UK AU CA AS"],
    ["Care.com","https://www.care.com","Babysitting, pet care and senior care.","US CA UK AU EU"],
    ["Yoopies","https://yoopies.fr","Babysitting, tutoring and housekeeping in France.","FR"],
    ["Instawork","https://www.instawork.com","Book paid shifts in warehouses, events and restaurants.","US CA"],
@@ -411,6 +413,7 @@ window.FMHY_PAGES = [
   { h: "Lower your bills", items: [
    ["Energie-Info","https://www.energie-info.fr","Official French energy offer comparator.","FR",1],
    ["Ofgem","https://www.ofgem.gov.uk","Official UK advice on energy switching and help.","UK"],
+   ["Uswitch","https://www.uswitch.com","Free UK comparison for energy, broadband and mobile deals.","UK"],
    ["JustWatch","https://www.justwatch.com","See which streaming service has a film, so you keep only one subscription.","WW"]
   ]}
  ]
@@ -608,6 +611,7 @@ window.FMHY_AVOID = {
 
 /* Changelog shown on the What's new page. Newest first. */
 window.FMHY_NEWS = [
+ ["2026-12-20","Added reBuy, Outschool and Uswitch. Achievement is now called Evidation. Updated selling fees for eBay UK and Depop, and countries for Peerspace and Pawshake."],
  ["2026-12-19","Added Swappa, World of Books Sell (formerly Ziffit), ecoATM, Airbnb hosting, Pond5, Instawork, Indeed Flex, Brigad, StaffMe, Stuvia and Patreon. ShopBack now also listed for the US."],
  ["2026-12-18","Added foodsharing (Germany, Austria, Switzerland) and Trolley.co.uk (UK supermarket price comparison). Added a warning that AI training projects can end suddenly."],
  ["2026-12-17","Added free TV services (ITVX, ARD Mediathek, CBC Gem, ABC iview, SBS On Demand), free software (Inkscape, Blender, Audacity, OBS Studio), free courses (CS50, MIT OpenCourseWare, Microsoft Learn) and Standard Ebooks. Updated the Caddle and OpenClassrooms links."],
