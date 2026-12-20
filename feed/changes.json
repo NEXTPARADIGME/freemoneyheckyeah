@@ -2,6 +2,59 @@
  "site": "https://freemoneyheckyeah.net",
  "updates": [
   {
+   "id": "2026-12-20T06-53-02-502Z",
+   "date": "2026-12-20",
+   "added": [
+    {
+     "name": "Evidation",
+     "url": "https://my.evidation.com",
+     "desc": "Formerly Achievement. Points for healthy activity and health studies, paid out in cash.",
+     "regions": "US",
+     "star": true,
+     "page": "Move and earn",
+     "section": "Health and research",
+     "link": "https://freemoneyheckyeah.net/#fitness"
+    },
+    {
+     "name": "reBuy",
+     "url": "https://www.rebuy.de/verkaufen",
+     "desc": "Sell used phones, tech, books and games by post.",
+     "regions": "DE",
+     "star": false,
+     "page": "Sell and rent",
+     "section": "Sell second-hand",
+     "link": "https://freemoneyheckyeah.net/#sell"
+    },
+    {
+     "name": "Outschool",
+     "url": "https://teach.outschool.com/getting-started/",
+     "desc": "Teach small online classes to kids on any subject you know well. No teaching diploma needed.",
+     "regions": "US CA UK AU",
+     "star": false,
+     "page": "Gigs and freelance",
+     "section": "Teaching and tutoring",
+     "link": "https://freemoneyheckyeah.net/#gigs"
+    },
+    {
+     "name": "Uswitch",
+     "url": "https://www.uswitch.com",
+     "desc": "Free UK comparison for energy, broadband and mobile deals.",
+     "regions": "UK",
+     "star": false,
+     "page": "Bills and benefits",
+     "section": "Lower your bills",
+     "link": "https://freemoneyheckyeah.net/#aid"
+    }
+   ],
+   "removed": [
+    {
+     "name": "Achievement by Evidation",
+     "page": "Move and earn",
+     "reason": ""
+    }
+   ]
+  },
+  {
    "id": "2026-12-19T06-53-03-194Z",
    "date": "2026-12-19",
    "added": [
