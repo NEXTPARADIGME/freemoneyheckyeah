@@ -2,6 +2,39 @@
  "site": "https://freemoneyheckyeah.net",
  "updates": [
   {
+   "id": "2026-12-21T06-52-50-688Z",
+   "date": "2026-12-21",
+   "added": [
+    {
+     "name": "Chollometro",
+     "url": "https://www.chollometro.com",
+     "desc": "Spain's biggest deal community.",
+     "regions": "EU",
+     "star": false,
+     "page": "Deals and price tracking",
+     "section": "Deal communities",
+     "link": "https://freemoneyheckyeah.net/#deals"
+    },
+    {
+     "name": "Pepper.com NL",
+     "url": "https://nl.pepper.com",
+     "desc": "Dutch deal community.",
+     "regions": "EU",
+     "star": false,
+     "page": "Deals and price tracking",
+     "section": "Deal communities",
+     "link": "https://freemoneyheckyeah.net/#deals"
+    }
+   ],
+   "removed": [
+    {
+     "name": "Sampler",
+     "page": "Free stuff",
+     "reason": "Free samples app. Since 2024 many users report sample boxes that never ship, and there is little sign of activity."
+    }
+   ]
+  },
+  {
    "id": "2026-12-20T06-53-02-502Z",
    "date": "2026-12-20",
    "added": [
