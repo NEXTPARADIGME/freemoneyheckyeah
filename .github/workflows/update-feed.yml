@@ -1,12 +1,15 @@
 # After each change to data.js, list what was added and removed in feed/changes.json.
 # The Reddit bot (reddit-bot/) reads https://freemoneyheckyeah.net/feed/changes.json
 # and posts every new update to r/freemoneyheckyeah.
+# Then rebuild the pages, sitemap and RSS feed (tools/build-pages.mjs) and, once they are live,
+# tell search engines and Bluesky (tools/announce.mjs).
 name: Update change feed
 
 on:
   push:
     branches: [main]
-    paths: [data.js]
+    paths: [data.js, index.html, tools/**]
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -29,21 +32,41 @@ jobs:
         env:
           BEFORE: ${{ github.event.before }}
         run: |
+          if [ -z "$BEFORE" ]; then exit 0; fi
           if git cat-file -e "$BEFORE:data.js" 2>/dev/null; then
             git show "$BEFORE:data.js" > /tmp/old-data.js
           else
             git show HEAD~1:data.js > /tmp/old-data.js || true
           fi
           node tools/update-feed.mjs /tmp/old-data.js data.js feed/changes.json
-      - name: Commit the feed
+      - name: Build the pages, sitemap and RSS feed
+        # If this fails, the change feed is still saved and the pages stay as they were.
+        continue-on-error: true
+        run: node tools/build-pages.mjs
+      - name: Commit the result
         run: |
-          git diff --quiet feed/changes.json && exit 0
+          git add -A
+          git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add feed/changes.json
-          git commit -m "Update change feed"
+          git commit -m "Update pages and change feed"
           for i in 1 2 3 4; do
             git push && exit 0
             git pull --rebase origin main
           done
           exit 1
+      - name: Tell search engines and Bluesky
+        # A failure here must not hide that the site itself was updated.
+        continue-on-error: true
+        env:
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          # Everything that changed since the push, or every page when started by hand.
+          if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE" 2>/dev/null; then
+            git diff --name-only --diff-filter=d "$BEFORE" HEAD > /tmp/changed.txt
+          else
+            git ls-files > /tmp/changed.txt
+          fi
+          node tools/announce.mjs /tmp/changed.txt
