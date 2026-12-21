@@ -17,6 +17,7 @@ let posts, store, refuse;
 
 const reddit = {
   getNewPosts: () => ({ all: async () => [...posts] }),
+  getPostById: async (id) => posts.find((p) => p.id === id) ?? Promise.reject(new Error(`no post ${id}`)),
   submitPost: async ({ title }) => {
     if (refuse?.(title)) throw new Error('refused by Reddit');
     posts.unshift(post(title));
@@ -24,7 +25,7 @@ const reddit = {
   },
 };
 function post(title, stickied = false) {
-  const p = { id: `t3_${posts.length}`, title, permalink: `/r/x/${posts.length}`, removed: false, spam: false, stickied, pins: 0, sticky: async () => { p.pins++; } };
+  const p = { id: `t3_${posts.length}`, title, permalink: `/r/x/${posts.length}`, removed: false, spam: false, stickied, pins: 0, edits: [], sticky: async () => { p.pins++; }, edit: async ({ text }) => { p.edits.push(text); } };
   return p;
 }
 const redis = {
@@ -95,6 +96,25 @@ test('an update refused 3 times is skipped', async () => {
   for (let i = 0; i < 3; i++) await assert.rejects(publish(START + i), /refused by Reddit/);
   await publish(START + 3);
   assert.deepEqual(titles(), [WELCOME, 'New: a (2026-12-16)']);
+});
+
+test('a post is rewritten once when its text changes, and never without a reason', async () => {
+  await publish();
+  await publish(START + 1);
+  assert.deepEqual(posts[0].edits, []);
+  store.set(`text:${feed.updates[0].id}`, 'the old layout');
+  await publish(START + 2);
+  await publish(START + 3);
+  assert.equal(posts[0].edits.length, 1);
+  assert.match(posts[0].edits[0], /^## Added to /);
+});
+
+test('a deleted post is not rewritten and stops nothing', async () => {
+  await publish();
+  posts = [];
+  store.delete(`text:${feed.updates[0].id}`);
+  await publish(START + MIN_GAP_MS);
+  assert.deepEqual(titles(), ['New: a (2026-12-16)']);
 });
 
 test('a failure releases the lock', async () => {
