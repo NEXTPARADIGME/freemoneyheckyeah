@@ -39,23 +39,29 @@ const titles = () => posts.map((p) => p.title).reverse();
 
 beforeEach(() => { posts = []; store = new Map(); refuse = undefined; });
 
-test('the first run pins the welcome post and posts the oldest update', async () => {
+test('the first run pins the welcome post and posts the newest update', async () => {
   assert.equal((await publish()).length, 2);
-  assert.deepEqual(titles(), [WELCOME, 'New: a (2026-12-16)']);
+  assert.deepEqual(titles(), [WELCOME, 'New: c (2026-12-18)']);
   assert.equal(posts.at(-1).pins, 1);
 });
 
-test('the other updates follow, one every 3 hours, then nothing more', async () => {
+test('older updates follow, one every 3 hours, then nothing more', async () => {
   await publish();
   assert.deepEqual(await publish(START + MIN_GAP_MS - 1), []);
   for (let i = 1; i <= 5; i++) await publish(START + i * MIN_GAP_MS);
-  assert.deepEqual(titles().slice(1), ['New: a (2026-12-16)', 'New: b (2026-12-17)', 'New: c (2026-12-18)']);
+  assert.deepEqual(titles().slice(1), ['New: c (2026-12-18)', 'New: a (2026-12-16)', 'New: b (2026-12-17)']);
+});
+
+test('a fresh update does not wait behind the older ones', async () => {
+  await publish();
+  await publish(START + 60_000, { updates: [update(19, 'd'), ...feed.updates] });
+  assert.equal(titles().at(-1), 'New: d (2026-12-19)');
 });
 
 test('posts published by hand are not repeated', async () => {
-  posts = [post('New:  A (2026-12-16) '), post(WELCOME)];
+  posts = [post('New:  C (2026-12-18) '), post('New: a (2026-12-16)'), post(WELCOME)];
   await publish();
-  assert.deepEqual(titles().slice(2), ['New: b (2026-12-17)']);
+  assert.deepEqual(titles().slice(3), ['New: b (2026-12-17)']);
 });
 
 test('a welcome post published by hand is pinned once, unless it already is', async () => {
@@ -75,7 +81,7 @@ test('a deleted welcome post is not published again', async () => {
   await publish();
   posts = [];
   await publish(START + MIN_GAP_MS);
-  assert.deepEqual(titles(), ['New: b (2026-12-17)']);
+  assert.deepEqual(titles(), ['New: a (2026-12-16)']);
 });
 
 test('two runs at the same time post once', async () => {
@@ -85,10 +91,10 @@ test('two runs at the same time post once', async () => {
 });
 
 test('an update refused 3 times is skipped', async () => {
-  refuse = (title) => title.includes('New: a ');
+  refuse = (title) => title.includes('New: c ');
   for (let i = 0; i < 3; i++) await assert.rejects(publish(START + i), /refused by Reddit/);
   await publish(START + 3);
-  assert.deepEqual(titles(), [WELCOME, 'New: b (2026-12-17)']);
+  assert.deepEqual(titles(), [WELCOME, 'New: a (2026-12-16)']);
 });
 
 test('a failure releases the lock', async () => {
