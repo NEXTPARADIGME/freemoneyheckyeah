@@ -21,8 +21,8 @@ so the site's change feed travels inside the app:
    served at https://freemoneyheckyeah.net/feed/changes.json.
 3. `release.mjs` runs every hour on the owner's computer. When the feed has a new update, it uploads a new
    version of the app with the feed inside and installs it on the subreddit.
-4. The app posts what it has not posted yet: at install, then every hour, at most one update every 3 hours.
-   It compares titles with the last 100 posts, so an update posted by hand is not posted twice.
+4. The app posts the newest update as soon as it is installed. If older ones are still waiting, they follow,
+   one every 3 hours. It compares titles with the last 100 posts, so an update posted by hand is not posted twice.
 
 ### Set up on a Windows computer
 
