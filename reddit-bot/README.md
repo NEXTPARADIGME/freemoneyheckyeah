@@ -23,6 +23,7 @@ so the site's change feed travels inside the app:
    version of the app with the feed inside and installs it on the subreddit.
 4. The app posts the newest update as soon as it is installed. If older ones are still waiting, they follow,
    one every 3 hours. It compares titles with the last 100 posts, so an update posted by hand is not posted twice.
+   When the layout changes, it rewrites its 10 latest updates.
 
 ### Set up on a Windows computer
 

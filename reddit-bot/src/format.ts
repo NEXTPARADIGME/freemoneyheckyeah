@@ -66,23 +66,21 @@ export function postTitle(u: Update): string {
   return title.length <= 300 ? title : `${title.slice(0, 297)}...`;
 }
 
+// Each title is followed by a list: in the feed, Reddit glues two titles in a row together, without a space.
 export function postBody(u: Update): string {
   const { added, renamed, removed } = splitRenames(u);
   const out: string[] = [];
-  if (added.length) {
-    out.push(`## Added to the directory (${added.length})`, '');
-    const pages = new Map<string, Added[]>();
-    for (const a of added) pages.set(a.page, [...(pages.get(a.page) ?? []), a]);
-    for (const [page, items] of pages) {
-      out.push(`### ${link(page, items[0].link)}`, '');
-      for (const a of items) {
-        out.push(`* **${link(a.name, a.url)}**${a.star ? ' ⭐ top pick' : ''}: ${md(a.desc)} *${md(a.section)} · ${regions(a.regions)}*`);
-      }
-      out.push('');
+  const pages = new Map<string, Added[]>();
+  for (const a of added) pages.set(a.page, [...(pages.get(a.page) ?? []), a]);
+  for (const [page, items] of pages) {
+    out.push(`## Added to ${link(page, items[0].link)}`, '');
+    for (const a of items) {
+      out.push(`* **${link(a.name, a.url)}**${a.star ? ' ⭐ top pick' : ''}: ${md(a.desc)} *${md(a.section)} · ${regions(a.regions)}*`);
     }
+    out.push('');
   }
   if (removed.length) {
-    out.push(`## Removed from the directory (${removed.length})`, '');
+    out.push('## Removed from the directory', '');
     for (const r of removed) out.push(`* **${md(r.name)}** (${md(r.page)})${r.reason ? `: ${md(r.reason)}` : ''}`);
     out.push('');
   }
