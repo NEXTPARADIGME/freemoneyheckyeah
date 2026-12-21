@@ -34,11 +34,17 @@ test('removal-only title', () => {
 
 test('body groups new sites by page, with description, section and countries', () => {
   const body = postBody(update);
-  assert.match(body, /^## Added to the directory \(4\)$/m);
-  assert.match(body, /^### \[Surveys\]\(https:\/\/freemoneyheckyeah\.net\/#surveys\)$/m);
+  assert.match(body, /^## Added to \[Surveys\]\(https:\/\/freemoneyheckyeah\.net\/#surveys\)$/m);
   assert.match(body, /^\* \*\*\[Prolific\]\(https:\/\/www\.prolific\.com\)\*\* ⭐ top pick: Research studies\. \*Survey panels · Worldwide\*$/m);
   assert.match(body, /\*Apps · US, UK\*/);
-  assert.equal(body.match(/^### /gm).length, 2);
+  assert.equal(body.match(/^## Added to /gm).length, 2);
+});
+
+test('every title is followed by a list', () => {
+  for (const u of [update, renamed]) {
+    const lines = postBody(u).split('\n').filter(Boolean);
+    lines.forEach((line, i) => { if (line.startsWith('#')) assert.match(lines[i + 1], /^\* /); });
+  }
 });
 
 test('body gives the reason of a removal', () => {
