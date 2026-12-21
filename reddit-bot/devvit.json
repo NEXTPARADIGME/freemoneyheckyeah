@@ -6,10 +6,6 @@
     "entry": "index.cjs"
   },
   "permissions": {
-    "http": {
-      "enable": true,
-      "domains": ["freemoneyheckyeah.net"]
-    },
     "redis": true,
     "reddit": { "enable": true, "scope": "user" }
   },
@@ -22,7 +18,8 @@
     }
   },
   "triggers": {
-    "onAppInstall": "/internal/triggers/install"
+    "onAppInstall": "/internal/triggers/install",
+    "onAppUpgrade": "/internal/triggers/upgrade"
   },
   "scripts": {
     "build": "node build.mjs"
