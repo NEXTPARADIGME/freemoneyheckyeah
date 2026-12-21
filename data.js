@@ -322,6 +322,8 @@ window.FMHY_PAGES = [
    ["HotUKDeals","https://www.hotukdeals.com","UK deal community.","UK",1],
    ["Slickdeals","https://slickdeals.net","Biggest US deal community.","US",1],
    ["mydealz","https://www.mydealz.de","German deal community.","DE"],
+   ["Chollometro","https://www.chollometro.com","Spain's biggest deal community.","EU"],
+   ["Pepper.com NL","https://nl.pepper.com","Dutch deal community.","EU"],
    ["RedFlagDeals","https://www.redflagdeals.com","Canadian deals forum.","CA"],
    ["OzBargain","https://www.ozbargain.com.au","Australian deal community.","AU"],
    ["r/deals","https://www.reddit.com/r/deals/","Deals shared on Reddit.","WW"]
@@ -352,7 +354,7 @@ window.FMHY_PAGES = [
   { h: "Anti-waste food", items: [
    ["Too Good To Go","https://www.toogoodtogo.com","Surprise bags of unsold food from shops and bakeries.","WW",1],
    ["Phenix","https://www.wearephenix.com","French anti-waste baskets from supermarkets and shops.","FR EU"],
-   ["Karma","https://karma.life","Discounted surplus food in Sweden, the UK and France.","UK FR EU"],
+   ["Karma","https://karma.life","Discounted surplus food from restaurants and shops, mainly in Sweden.","EU"],
    ["Flashfood","https://www.flashfood.com","Discounted groceries close to their best-before date.","US CA"],
    ["foodsharing","https://foodsharing.de","Non-profit network to collect and share surplus food for free in Germany, Austria and Switzerland.","DE EU"],
    ["Olio","https://olioapp.com","Neighbours and shops give away spare food for free.","UK WW"]
@@ -423,7 +425,7 @@ window.FMHY_PAGES = [
  intro: "People give away furniture, clothes, food and toys every day instead of throwing them away. Brands also send free products in exchange for honest reviews.",
  sections: [
   { h: "Free items from neighbours", items: [
-   ["Geev","https://www.geev.com","Free objects and food from people near you. The reference in France.","FR EU",1],
+   ["Geev","https://www.geev.com","Free objects and food from people near you. The reference in France.","FR",1],
    ["Donnons.org","https://donnons.org","French site for giving and getting objects for free.","FR"],
    ["Freecycle","https://www.freecycle.org","Local groups giving things away for free, worldwide.","WW",1],
    ["Trash Nothing","https://trashnothing.com","Easier app for Freecycle-style giveaway groups.","WW"],
@@ -433,7 +435,6 @@ window.FMHY_PAGES = [
   ]},
   { h: "Free samples", items: [
    ["PINCHme","https://www.pinchme.com","Free full-size and sample products in exchange for feedback.","US",1],
-   ["Sampler","https://sampler.io","Free samples from brands, matched to your profile.","US CA"],
    ["Sampleo","https://www.sampleo.com","Free product tests from brands in France.","FR"],
    ["r/freebies","https://www.reddit.com/r/freebies/","Daily free samples and offers posted by users.","WW"]
   ]},
@@ -594,6 +595,7 @@ window.FMHY_AVOID = {
   ["Recruiting is the main way to earn","That is a pyramid or multi-level marketing scheme."]
  ],
  graveyard: [
+  ["Sampler","Free samples app. Since 2024 many users report sample boxes that never ship, and there is little sign of activity."],
   ["Amazon Mechanical Turk","Microtask marketplace, closed for good on 30 September 2026."],
   ["Freecash","Removed from the App Store and Google Play in April 2026 for misleading marketing. Not listed while that stands."],
   ["Cashrewards","Australian cashback site, closed suddenly in September 2025."],
@@ -611,6 +613,7 @@ window.FMHY_AVOID = {
 
 /* Changelog shown on the What's new page. Newest first. */
 window.FMHY_NEWS = [
+ ["2026-12-21","Added Chollometro (Spain) and Pepper.com (Netherlands). Removed Sampler (sample boxes not arriving). Karma is now listed for Sweden only and Geev for France only."],
  ["2026-12-20","Added reBuy, Outschool and Uswitch. Achievement is now called Evidation. Updated selling fees for eBay UK and Depop, and countries for Peerspace and Pawshake."],
  ["2026-12-19","Added Swappa, World of Books Sell (formerly Ziffit), ecoATM, Airbnb hosting, Pond5, Instawork, Indeed Flex, Brigad, StaffMe, Stuvia and Patreon. ShopBack now also listed for the US."],
  ["2026-12-18","Added foodsharing (Germany, Austria, Switzerland) and Trolley.co.uk (UK supermarket price comparison). Added a warning that AI training projects can end suddenly."],
