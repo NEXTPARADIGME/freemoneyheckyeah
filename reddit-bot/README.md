@@ -1,31 +1,42 @@
-# fmhy-updates: the r/freemoneyheckyeah bot
+# FreeMoneyHeckYeah bot
 
-A small [Devvit](https://developers.reddit.com) app (Reddit's official platform for subreddit apps).
-Installed on r/freemoneyheckyeah, it checks the site's change feed every hour and posts each new update:
-the sites that were added and the ones that were removed, with the reason.
+This bot runs r/freemoneyheckyeah, the community of [FreeMoneyHeckYeah](https://freemoneyheckyeah.net),
+a free directory of legit ways to earn a bit of extra money, save money and get things for free.
 
-How the pieces fit:
+When sites are added to the directory, it posts their names, what they do and the countries where they work.
+When a site is removed, it posts the reason. It also publishes and pins the welcome post, once.
+
+It collects nothing about you, sends nothing outside Reddit, and only posts on r/freemoneyheckyeah.
+
+---
+
+## For developers
+
+A [Devvit](https://developers.reddit.com) app. Reddit does not let apps download from personal domains
+([HTTP fetch policy](https://developers.reddit.com/docs/capabilities/server/http-fetch-policy)),
+so the site's change feed travels inside the app:
 
 1. The daily watch edits `data.js` and pushes it to `main`.
-2. `.github/workflows/update-feed.yml` compares the old and new `data.js` and adds an update to
-   `feed/changes.json` (served at https://freemoneyheckyeah.net/feed/changes.json).
-3. This app reads that feed at minute 17 of every hour, and posts any update it has not posted yet
-   (at most 2 per run). Posts come from the app's own account and carry Reddit's "App" label.
-   When the app is first installed it skips what is already in the feed.
+2. `.github/workflows/update-feed.yml` adds the difference to `feed/changes.json`,
+   served at https://freemoneyheckyeah.net/feed/changes.json.
+3. `release.mjs` runs every hour on the owner's computer. When the feed has a new update, it uploads a new
+   version of the app with the feed inside and installs it on the subreddit.
+4. The app posts what it has not posted yet: at install, then every hour, at most one update every 3 hours.
+   It compares titles with the last 100 posts, so an update posted by hand is not posted twice.
 
-## Deploy (needs a Reddit account that moderates the subreddit)
+### Set up on a Windows computer
+
+Needs Node.js 22 or later and the Reddit account that owns the app.
 
 ```sh
-cd reddit-bot
-npm install
-npx devvit login          # opens Reddit in the browser: click Allow
-npm run deploy            # builds and uploads the app
-npx devvit install freemoneyheckyeah
+npm ci --omit=dev
+npx devvit login
+node release.mjs
+powershell -NoProfile -ExecutionPolicy Bypass -File windows\schedule.ps1
 ```
 
-Reddit reviews the request to fetch `freemoneyheckyeah.net` before the app can read the feed.
-Logs: `npx devvit logs freemoneyheckyeah`.
+`release.log` lists every run. `npx devvit logs freemoneyheckyeah --since 1h` shows what the app did on Reddit.
 
-## Develop
+### Tests
 
-`npm test` checks the post format. `npm run check` type-checks.
+`npm ci`, then `npm run check` for types and `npm test`.

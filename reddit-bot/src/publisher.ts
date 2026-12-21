@@ -1,0 +1,103 @@
+// Decides what to publish on the subreddit, and publishes it once.
+import { type Feed, postBody, postTitle } from './format.js';
+import { WELCOME_BODY, WELCOME_TITLE } from './welcome.js';
+
+// One update every 3 hours at most, so a backlog never floods the subreddit.
+export const MIN_GAP_MS = 3 * 60 * 60 * 1000;
+const LOCK_MS = 2 * 60 * 1000;
+const MAX_TRIES = 3;
+
+type Post = {
+  id: string; title: string; permalink: string; removed: boolean; spam: boolean; stickied: boolean;
+  sticky(): Promise<void>;
+};
+export type RedditApi = {
+  getNewPosts(options: { subredditName: string; limit: number; pageSize: number }): { all(): Promise<Post[]> };
+  submitPost(options: { subredditName: string; title: string; text: string }): Promise<Post>;
+};
+export type RedisApi = {
+  get(key: string): Promise<string | undefined>;
+  mGet(keys: string[]): Promise<(string | null)[]>;
+  set(key: string, value: string, options?: { nx?: boolean; expiration?: Date }): Promise<unknown>;
+  incrBy(key: string, value: number): Promise<number>;
+  del(...keys: string[]): Promise<void>;
+};
+export type Deps = { feed: Feed; reddit: RedditApi; redis: RedisApi; subredditName: string; now: number };
+
+const postedKey = (id: string) => `posted:${id}`;
+const WELCOME_KEY = 'welcome-post';
+const sameTitle = (title: string) => title.toLowerCase().replace(/\s+/g, ' ').trim();
+
+// Pins the welcome post, publishing it first if the subreddit has none, then posts the oldest pending update.
+// Returns the links of the new posts.
+export async function publishPending(deps: Deps): Promise<string[]> {
+  const { redis, now } = deps;
+  // Reddit may deliver a trigger twice, or start the hourly task during an install: only one run may post.
+  const token = `${now}-${Math.random()}`;
+  await redis.set('lock', token, { nx: true, expiration: new Date(now + LOCK_MS) });
+  if ((await redis.get('lock')) !== token) {
+    console.log('another run is already posting');
+    return [];
+  }
+  try {
+    return await publish(deps);
+  } finally {
+    await redis.del('lock');
+  }
+}
+
+async function publish({ feed, reddit, redis, subredditName, now }: Deps): Promise<string[]> {
+  const links: string[] = [];
+  // Oldest first, so the subreddit reads in order.
+  const updates = feed.updates.filter((u) => u.added.length || u.removed.length).reverse();
+  const done = updates.length ? await redis.mGet(updates.map((u) => postedKey(u.id))) : [];
+  const pending = updates.filter((_, i) => !done[i]);
+  const welcomed = await redis.get(WELCOME_KEY);
+  if (!pending.length && welcomed) return links;
+
+  // Some posts may already be there, published by hand: never repeat them.
+  const recent = await reddit.getNewPosts({ subredditName, limit: 100, pageSize: 100 }).all();
+  const titles = new Set(recent.map((p) => sameTitle(p.title)));
+
+  async function submit(title: string, text: string): Promise<Post> {
+    const post = await reddit.submitPost({ subredditName, title, text });
+    const link = `https://www.reddit.com${post.permalink}`;
+    console.log(`published "${title}" ${link} (removed: ${post.removed}, spam: ${post.spam})`);
+    links.push(link);
+    return post;
+  }
+
+  if (!welcomed) {
+    const existing = recent.find((p) => sameTitle(p.title) === sameTitle(WELCOME_TITLE));
+    const post = existing ?? (await submit(WELCOME_TITLE, WELCOME_BODY));
+    await redis.set(WELCOME_KEY, post.id);
+    if (!post.stickied) {
+      await post.sticky().then(
+        () => console.log('pinned the welcome post'),
+        (err: unknown) => console.error('could not pin the welcome post:', err),
+      );
+    }
+  }
+
+  const lastPost = Number((await redis.get('last-post-at')) ?? 0);
+  if (now - lastPost < MIN_GAP_MS) return links;
+
+  for (const u of pending) {
+    const title = postTitle(u);
+    if (titles.has(sameTitle(title))) {
+      await redis.set(postedKey(u.id), 'already there');
+      continue;
+    }
+    try {
+      const post = await submit(title, postBody(u));
+      await redis.set(postedKey(u.id), post.id);
+      await redis.set('last-post-at', String(now));
+    } catch (err) {
+      // After a few refusals, skip this update instead of blocking the next ones.
+      if ((await redis.incrBy(`tries:${u.id}`, 1)) >= MAX_TRIES) await redis.set(postedKey(u.id), 'refused');
+      throw err;
+    }
+    break;
+  }
+  return links;
+}

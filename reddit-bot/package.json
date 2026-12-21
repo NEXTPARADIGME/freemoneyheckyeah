@@ -1,23 +1,21 @@
 {
-  "name": "fmhy-updates",
+  "name": "freemoneyheckyeahbot",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Reddit bot that posts FreeMoneyHeckYeah directory updates to r/freemoneyheckyeah.",
   "scripts": {
     "build": "node build.mjs",
     "check": "tsc --noEmit",
-    "test": "node build.mjs && node --test test/*.test.mjs",
-    "login": "devvit login",
-    "deploy": "node build.mjs && devvit upload",
-    "install-sub": "devvit install freemoneyheckyeah"
+    "test": "node --test test/*.test.mjs",
+    "release": "node release.mjs"
   },
   "dependencies": {
-    "@devvit/web": "0.15.8"
+    "@devvit/web": "0.15.8",
+    "devvit": "0.15.8",
+    "esbuild": "^0.25.0"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
-    "devvit": "0.15.8",
-    "esbuild": "^0.25.0",
     "typescript": "^5.6.0"
   }
 }

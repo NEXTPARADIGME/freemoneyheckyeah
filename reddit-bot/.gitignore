@@ -1,2 +1,6 @@
 node_modules/
 dist/
+# Written by release.mjs
+feed.json
+release-state.json
+release.log
