@@ -1,0 +1,98 @@
+import { beforeEach, test } from 'node:test';
+import assert from 'node:assert/strict';
+import { load } from './load.mjs';
+
+const { publishPending, MIN_GAP_MS } = await load('src/publisher.ts');
+
+const START = Date.parse('2026-12-21T20:00:00Z');
+const WELCOME = 'Welcome to r/freemoneyheckyeah: start here';
+
+const update = (day, name) => ({
+  id: `2026-12-${day}T06-52-50-688Z`, date: `2026-12-${day}`, removed: [],
+  added: [{ name, url: `https://${name}.example`, desc: 'd', regions: 'WW', star: false, page: 'P', section: 'S', link: 'https://freemoneyheckyeah.net/#p' }],
+});
+const feed = { updates: [update(18, 'c'), update(17, 'b'), update(16, 'a')] };
+
+let posts, store, refuse;
+
+const reddit = {
+  getNewPosts: () => ({ all: async () => [...posts] }),
+  submitPost: async ({ title }) => {
+    if (refuse?.(title)) throw new Error('refused by Reddit');
+    posts.unshift(post(title));
+    return posts[0];
+  },
+};
+function post(title, stickied = false) {
+  const p = { id: `t3_${posts.length}`, title, permalink: `/r/x/${posts.length}`, removed: false, spam: false, stickied, pins: 0, sticky: async () => { p.pins++; } };
+  return p;
+}
+const redis = {
+  get: async (k) => store.get(k),
+  mGet: async (keys) => keys.map((k) => store.get(k) ?? null),
+  set: async (k, v, o) => { if (!o?.nx || !store.has(k)) store.set(k, v); },
+  incrBy: async (k, n) => { store.set(k, String(Number(store.get(k) ?? 0) + n)); return Number(store.get(k)); },
+  del: async (...keys) => { for (const k of keys) store.delete(k); },
+};
+const publish = (now = START, f = feed) => publishPending({ feed: f, reddit, redis, subredditName: 'x', now });
+const titles = () => posts.map((p) => p.title).reverse();
+
+beforeEach(() => { posts = []; store = new Map(); refuse = undefined; });
+
+test('the first run pins the welcome post and posts the oldest update', async () => {
+  assert.equal((await publish()).length, 2);
+  assert.deepEqual(titles(), [WELCOME, 'New: a (2026-12-16)']);
+  assert.equal(posts.at(-1).pins, 1);
+});
+
+test('the other updates follow, one every 3 hours, then nothing more', async () => {
+  await publish();
+  assert.deepEqual(await publish(START + MIN_GAP_MS - 1), []);
+  for (let i = 1; i <= 5; i++) await publish(START + i * MIN_GAP_MS);
+  assert.deepEqual(titles().slice(1), ['New: a (2026-12-16)', 'New: b (2026-12-17)', 'New: c (2026-12-18)']);
+});
+
+test('posts published by hand are not repeated', async () => {
+  posts = [post('New:  A (2026-12-16) '), post(WELCOME)];
+  await publish();
+  assert.deepEqual(titles().slice(2), ['New: b (2026-12-17)']);
+});
+
+test('a welcome post published by hand is pinned once, unless it already is', async () => {
+  posts = [post(WELCOME)];
+  const welcome = posts[0];
+  await publish();
+  await publish(START + MIN_GAP_MS);
+  assert.equal(welcome.pins, 1);
+  posts = [post(WELCOME, true)];
+  store.clear();
+  const pinned = posts[0];
+  await publish();
+  assert.equal(pinned.pins, 0);
+});
+
+test('a deleted welcome post is not published again', async () => {
+  await publish();
+  posts = [];
+  await publish(START + MIN_GAP_MS);
+  assert.deepEqual(titles(), ['New: b (2026-12-17)']);
+});
+
+test('two runs at the same time post once', async () => {
+  const [one, two] = await Promise.all([publish(), publish()]);
+  assert.equal(one.length + two.length, 2);
+  assert.equal(posts.length, 2);
+});
+
+test('an update refused 3 times is skipped', async () => {
+  refuse = (title) => title.includes('New: a ');
+  for (let i = 0; i < 3; i++) await assert.rejects(publish(START + i), /refused by Reddit/);
+  await publish(START + 3);
+  assert.deepEqual(titles(), [WELCOME, 'New: b (2026-12-17)']);
+});
+
+test('a failure releases the lock', async () => {
+  refuse = () => true;
+  await assert.rejects(publish());
+  assert.equal(store.has('lock'), false);
+});
