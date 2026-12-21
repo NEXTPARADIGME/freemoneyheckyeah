@@ -2,7 +2,7 @@
 import { type Feed, postBody, postTitle } from './format.js';
 import { WELCOME_BODY, WELCOME_TITLE } from './welcome.js';
 
-// One update every 3 hours at most, so a backlog never floods the subreddit.
+// Pause between two older updates, so a backlog never floods the subreddit.
 export const MIN_GAP_MS = 3 * 60 * 60 * 1000;
 const LOCK_MS = 2 * 60 * 1000;
 const MAX_TRIES = 3;
@@ -28,7 +28,7 @@ const postedKey = (id: string) => `posted:${id}`;
 const WELCOME_KEY = 'welcome-post';
 const sameTitle = (title: string) => title.toLowerCase().replace(/\s+/g, ' ').trim();
 
-// Pins the welcome post, publishing it first if the subreddit has none, then posts the oldest pending update.
+// Pins the welcome post, publishing it first if the subreddit has none, then posts one pending update.
 // Returns the links of the new posts.
 export async function publishPending(deps: Deps): Promise<string[]> {
   const { redis, now } = deps;
@@ -48,7 +48,7 @@ export async function publishPending(deps: Deps): Promise<string[]> {
 
 async function publish({ feed, reddit, redis, subredditName, now }: Deps): Promise<string[]> {
   const links: string[] = [];
-  // Oldest first, so the subreddit reads in order.
+  // From oldest to newest.
   const updates = feed.updates.filter((u) => u.added.length || u.removed.length).reverse();
   const done = updates.length ? await redis.mGet(updates.map((u) => postedKey(u.id))) : [];
   const pending = updates.filter((_, i) => !done[i]);
@@ -79,10 +79,13 @@ async function publish({ feed, reddit, redis, subredditName, now }: Deps): Promi
     }
   }
 
+  // The newest update goes out at once. Older ones, left over from a pause, wait for their turn.
+  const newest = updates.at(-1);
+  const queue = pending.filter((u) => u === newest);
   const lastPost = Number((await redis.get('last-post-at')) ?? 0);
-  if (now - lastPost < MIN_GAP_MS) return links;
+  if (now - lastPost >= MIN_GAP_MS) queue.push(...pending.filter((u) => u !== newest));
 
-  for (const u of pending) {
+  for (const u of queue) {
     const title = postTitle(u);
     if (titles.has(sameTitle(title))) {
       await redis.set(postedKey(u.id), 'already there');
