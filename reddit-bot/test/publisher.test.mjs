@@ -17,13 +17,16 @@ let posts, store, refuse;
 
 const reddit = {
   getNewPosts: () => ({ all: async () => [...posts] }),
-  submitPost: async ({ title, text }) => {
+  submitPost: async ({ title }) => {
     if (refuse?.(title)) throw new Error('refused by Reddit');
-    const post = { id: `t3_${posts.length}`, title, text, permalink: `/r/x/${posts.length}`, removed: false, spam: false, sticky: async () => { post.pinned = true; } };
-    posts.unshift(post);
-    return post;
+    posts.unshift(post(title));
+    return posts[0];
   },
 };
+function post(title, stickied = false) {
+  const p = { id: `t3_${posts.length}`, title, permalink: `/r/x/${posts.length}`, removed: false, spam: false, stickied, pins: 0, sticky: async () => { p.pins++; } };
+  return p;
+}
 const redis = {
   get: async (k) => store.get(k),
   mGet: async (keys) => keys.map((k) => store.get(k) ?? null),
@@ -39,7 +42,7 @@ beforeEach(() => { posts = []; store = new Map(); refuse = undefined; });
 test('the first run pins the welcome post and posts the oldest update', async () => {
   assert.equal((await publish()).length, 2);
   assert.deepEqual(titles(), [WELCOME, 'New: a (2026-12-16)']);
-  assert.equal(posts.at(-1).pinned, true);
+  assert.equal(posts.at(-1).pins, 1);
 });
 
 test('the other updates follow, one every 3 hours, then nothing more', async () => {
@@ -50,9 +53,22 @@ test('the other updates follow, one every 3 hours, then nothing more', async () 
 });
 
 test('posts published by hand are not repeated', async () => {
-  posts = [{ title: 'New:  A (2026-12-16) ' }, { title: WELCOME }];
+  posts = [post('New:  A (2026-12-16) '), post(WELCOME)];
   await publish();
   assert.deepEqual(titles().slice(2), ['New: b (2026-12-17)']);
+});
+
+test('a welcome post published by hand is pinned once, unless it already is', async () => {
+  posts = [post(WELCOME)];
+  const welcome = posts[0];
+  await publish();
+  await publish(START + MIN_GAP_MS);
+  assert.equal(welcome.pins, 1);
+  posts = [post(WELCOME, true)];
+  store.clear();
+  const pinned = posts[0];
+  await publish();
+  assert.equal(pinned.pins, 0);
 });
 
 test('a deleted welcome post is not published again', async () => {

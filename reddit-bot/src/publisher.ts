@@ -7,9 +7,12 @@ export const MIN_GAP_MS = 3 * 60 * 60 * 1000;
 const LOCK_MS = 2 * 60 * 1000;
 const MAX_TRIES = 3;
 
-type Post = { id: string; permalink: string; removed: boolean; spam: boolean; sticky(): Promise<void> };
+type Post = {
+  id: string; title: string; permalink: string; removed: boolean; spam: boolean; stickied: boolean;
+  sticky(): Promise<void>;
+};
 export type RedditApi = {
-  getNewPosts(options: { subredditName: string; limit: number; pageSize: number }): { all(): Promise<{ title: string }[]> };
+  getNewPosts(options: { subredditName: string; limit: number; pageSize: number }): { all(): Promise<Post[]> };
   submitPost(options: { subredditName: string; title: string; text: string }): Promise<Post>;
 };
 export type RedisApi = {
@@ -22,9 +25,10 @@ export type RedisApi = {
 export type Deps = { feed: Feed; reddit: RedditApi; redis: RedisApi; subredditName: string; now: number };
 
 const postedKey = (id: string) => `posted:${id}`;
+const WELCOME_KEY = 'welcome-post';
 const sameTitle = (title: string) => title.toLowerCase().replace(/\s+/g, ' ').trim();
 
-// Publishes the welcome post if the subreddit has none, then the oldest update not posted yet.
+// Pins the welcome post, publishing it first if the subreddit has none, then posts the oldest pending update.
 // Returns the links of the new posts.
 export async function publishPending(deps: Deps): Promise<string[]> {
   const { redis, now } = deps;
@@ -48,7 +52,7 @@ async function publish({ feed, reddit, redis, subredditName, now }: Deps): Promi
   const updates = feed.updates.filter((u) => u.added.length || u.removed.length).reverse();
   const done = updates.length ? await redis.mGet(updates.map((u) => postedKey(u.id))) : [];
   const pending = updates.filter((_, i) => !done[i]);
-  const welcomed = await redis.get('welcome');
+  const welcomed = await redis.get(WELCOME_KEY);
   if (!pending.length && welcomed) return links;
 
   // Some posts may already be there, published by hand: never repeat them.
@@ -64,12 +68,14 @@ async function publish({ feed, reddit, redis, subredditName, now }: Deps): Promi
   }
 
   if (!welcomed) {
-    if (titles.has(sameTitle(WELCOME_TITLE))) {
-      await redis.set('welcome', 'already there');
-    } else {
-      const post = await submit(WELCOME_TITLE, WELCOME_BODY);
-      await redis.set('welcome', post.id);
-      await post.sticky().catch((err: unknown) => console.error('could not pin the welcome post:', err));
+    const existing = recent.find((p) => sameTitle(p.title) === sameTitle(WELCOME_TITLE));
+    const post = existing ?? (await submit(WELCOME_TITLE, WELCOME_BODY));
+    await redis.set(WELCOME_KEY, post.id);
+    if (!post.stickied) {
+      await post.sticky().then(
+        () => console.log('pinned the welcome post'),
+        (err: unknown) => console.error('could not pin the welcome post:', err),
+      );
     }
   }
 
