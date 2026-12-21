@@ -1,1 +1,439 @@
-{ "site": "https://freemoneyheckyeah.net", "updates": [] }
+{
+ "site": "https://freemoneyheckyeah.net",
+ "updates": [
+  {
+   "id": "2026-12-21T06-52-50-688Z",
+   "date": "2026-12-21",
+   "added": [
+    {
+     "name": "Chollometro",
+     "url": "https://www.chollometro.com",
+     "desc": "Spain's biggest deal community.",
+     "regions": "EU",
+     "star": false,
+     "page": "Deals and price tracking",
+     "section": "Deal communities",
+     "link": "https://freemoneyheckyeah.net/#deals"
+    },
+    {
+     "name": "Pepper.com NL",
+     "url": "https://nl.pepper.com",
+     "desc": "Dutch deal community.",
+     "regions": "EU",
+     "star": false,
+     "page": "Deals and price tracking",
+     "section": "Deal communities",
+     "link": "https://freemoneyheckyeah.net/#deals"
+    }
+   ],
+   "removed": [
+    {
+     "name": "Sampler",
+     "page": "Free stuff",
+     "reason": "Free samples app. Since 2024 many users report sample boxes that never ship, and there is little sign of activity."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20T06-53-02-502Z",
+   "date": "2026-12-20",
+   "added": [
+    {
+     "name": "Evidation",
+     "url": "https://my.evidation.com",
+     "desc": "Formerly Achievement. Points for healthy activity and health studies, paid out in cash.",
+     "regions": "US",
+     "star": true,
+     "page": "Move and earn",
+     "section": "Health and research",
+     "link": "https://freemoneyheckyeah.net/#fitness"
+    },
+    {
+     "name": "reBuy",
+     "url": "https://www.rebuy.de/verkaufen",
+     "desc": "Sell used phones, tech, books and games by post.",
+     "regions": "DE",
+     "star": false,
+     "page": "Sell and rent",
+     "section": "Sell second-hand",
+     "link": "https://freemoneyheckyeah.net/#sell"
+    },
+    {
+     "name": "Outschool",
+     "url": "https://teach.outschool.com/getting-started/",
+     "desc": "Teach small online classes to kids on any subject you know well. No teaching diploma needed.",
+     "regions": "US CA UK AU",
+     "star": false,
+     "page": "Gigs and freelance",
+     "section": "Teaching and tutoring",
+     "link": "https://freemoneyheckyeah.net/#gigs"
+    },
+    {
+     "name": "Uswitch",
+     "url": "https://www.uswitch.com",
+     "desc": "Free UK comparison for energy, broadband and mobile deals.",
+     "regions": "UK",
+     "star": false,
+     "page": "Bills and benefits",
+     "section": "Lower your bills",
+     "link": "https://freemoneyheckyeah.net/#aid"
+    }
+   ],
+   "removed": [
+    {
+     "name": "Achievement by Evidation",
+     "page": "Move and earn",
+     "reason": ""
+    }
+   ]
+  },
+  {
+   "id": "2026-12-19T06-53-03-194Z",
+   "date": "2026-12-19",
+   "added": [
+    {
+     "name": "Swappa",
+     "url": "https://swappa.com",
+     "desc": "Sell your used phone directly to buyers, low 3% fee.",
+     "regions": "US",
+     "star": false,
+     "page": "Sell and rent",
+     "section": "Sell second-hand",
+     "link": "https://freemoneyheckyeah.net/#sell"
+    },
+    {
+     "name": "World of Books Sell",
+     "url": "https://sell.worldofbooks.com/en-gb",
+     "desc": "Formerly Ziffit. Scan barcodes of books, CDs and games, send them free.",
+     "regions": "UK",
+     "star": false,
+     "page": "Sell and rent",
+     "section": "Sell second-hand",
+     "link": "https://freemoneyheckyeah.net/#sell"
+    },
+    {
+     "name": "Pond5",
+     "url": "https://www.pond5.com",
+     "desc": "Sell stock video clips, music and sound effects.",
+     "regions": "WW",
+     "star": false,
+     "page": "Sell and rent",
+     "section": "Sell photos and designs",
+     "link": "https://freemoneyheckyeah.net/#sell"
+    },
+    {
+     "name": "Airbnb",
+     "url": "https://www.airbnb.com/host/homes",
+     "desc": "Rent out a spare room or your home while you travel.",
+     "regions": "WW",
+     "star": false,
+     "page": "Sell and rent",
+     "section": "Rent out what you own",
+     "link": "https://freemoneyheckyeah.net/#sell"
+    },
+    {
+     "name": "ecoATM",
+     "url": "https://www.ecoatm.com",
+     "desc": "Kiosks in supermarkets that pay cash for old phones on the spot.",
+     "regions": "US CA",
+     "star": false,
+     "page": "Sell and rent",
+     "section": "Recycle for money",
+     "link": "https://freemoneyheckyeah.net/#sell"
+    },
+    {
+     "name": "Stuvia",
+     "url": "https://www.stuvia.com",
+     "desc": "Sell your study notes and summaries to other students.",
+     "regions": "EU UK US CA",
+     "star": false,
+     "page": "Gigs and freelance",
+     "section": "Teaching and tutoring",
+     "link": "https://freemoneyheckyeah.net/#gigs"
+    },
+    {
+     "name": "Instawork",
+     "url": "https://www.instawork.com",
+     "desc": "Book paid shifts in warehouses, events and restaurants.",
+     "regions": "US CA",
+     "star": false,
+     "page": "Gigs and freelance",
+     "section": "Local gigs",
+     "link": "https://freemoneyheckyeah.net/#gigs"
+    },
+    {
+     "name": "Indeed Flex",
+     "url": "https://www.indeedflex.com",
+     "desc": "Temporary shifts booked in an app, run by Indeed.",
+     "regions": "US UK",
+     "star": false,
+     "page": "Gigs and freelance",
+     "section": "Local gigs",
+     "link": "https://freemoneyheckyeah.net/#gigs"
+    },
+    {
+     "name": "Brigad",
+     "url": "https://www.brigad.co",
+     "desc": "One-off shifts for freelance hospitality and care workers.",
+     "regions": "FR UK",
+     "star": false,
+     "page": "Gigs and freelance",
+     "section": "Local gigs",
+     "link": "https://freemoneyheckyeah.net/#gigs"
+    },
+    {
+     "name": "StaffMe",
+     "url": "https://www.staffme.fr",
+     "desc": "Short paid missions for students in France.",
+     "regions": "FR",
+     "star": false,
+     "page": "Gigs and freelance",
+     "section": "Local gigs",
+     "link": "https://freemoneyheckyeah.net/#gigs"
+    },
+    {
+     "name": "Patreon",
+     "url": "https://www.patreon.com",
+     "desc": "Monthly memberships from your fans.",
+     "regions": "WW",
+     "star": false,
+     "page": "Gigs and freelance",
+     "section": "Creator programs",
+     "link": "https://freemoneyheckyeah.net/#gigs"
+    }
+   ],
+   "removed": []
+  },
+  {
+   "id": "2026-12-18T06-52-47-675Z",
+   "date": "2026-12-18",
+   "added": [
+    {
+     "name": "foodsharing",
+     "url": "https://foodsharing.de",
+     "desc": "Non-profit network to collect and share surplus food for free in Germany, Austria and Switzerland.",
+     "regions": "DE EU",
+     "star": false,
+     "page": "Food and groceries",
+     "section": "Anti-waste food",
+     "link": "https://freemoneyheckyeah.net/#food"
+    },
+    {
+     "name": "Trolley.co.uk",
+     "url": "https://www.trolley.co.uk",
+     "desc": "Free UK supermarket price comparison across 14+ stores.",
+     "regions": "UK",
+     "star": false,
+     "page": "Food and groceries",
+     "section": "Grocery offers",
+     "link": "https://freemoneyheckyeah.net/#food"
+    }
+   ],
+   "removed": []
+  },
+  {
+   "id": "2026-12-17T06-53-10-682Z",
+   "date": "2026-12-17",
+   "added": [
+    {
+     "name": "ITVX",
+     "url": "https://www.itv.com/watch",
+     "desc": "Free British TV and films with ads.",
+     "regions": "UK",
+     "star": false,
+     "page": "Free films, music and books",
+     "section": "Free streaming",
+     "link": "https://freemoneyheckyeah.net/#media"
+    },
+    {
+     "name": "ARD Mediathek",
+     "url": "https://www.ardmediathek.de",
+     "desc": "German public TV on demand, free.",
+     "regions": "DE",
+     "star": false,
+     "page": "Free films, music and books",
+     "section": "Free streaming",
+     "link": "https://freemoneyheckyeah.net/#media"
+    },
+    {
+     "name": "CBC Gem",
+     "url": "https://gem.cbc.ca",
+     "desc": "Canadian public TV, free with ads.",
+     "regions": "CA",
+     "star": false,
+     "page": "Free films, music and books",
+     "section": "Free streaming",
+     "link": "https://freemoneyheckyeah.net/#media"
+    },
+    {
+     "name": "ABC iview",
+     "url": "https://iview.abc.net.au",
+     "desc": "Australian public TV on demand, free.",
+     "regions": "AU",
+     "star": false,
+     "page": "Free films, music and books",
+     "section": "Free streaming",
+     "link": "https://freemoneyheckyeah.net/#media"
+    },
+    {
+     "name": "SBS On Demand",
+     "url": "https://www.sbs.com.au/ondemand",
+     "desc": "Free Australian streaming of shows, films and sport.",
+     "regions": "AU",
+     "star": false,
+     "page": "Free films, music and books",
+     "section": "Free streaming",
+     "link": "https://freemoneyheckyeah.net/#media"
+    },
+    {
+     "name": "Standard Ebooks",
+     "url": "https://standardebooks.org",
+     "desc": "Beautifully formatted public-domain e-books, free.",
+     "regions": "WW",
+     "star": false,
+     "page": "Free films, music and books",
+     "section": "Free books",
+     "link": "https://freemoneyheckyeah.net/#media"
+    },
+    {
+     "name": "Inkscape",
+     "url": "https://inkscape.org",
+     "desc": "Free vector design tool instead of Illustrator.",
+     "regions": "WW",
+     "star": false,
+     "page": "Free films, music and books",
+     "section": "Free software",
+     "link": "https://freemoneyheckyeah.net/#media"
+    },
+    {
+     "name": "Blender",
+     "url": "https://www.blender.org",
+     "desc": "Free 3D modelling, animation and video editing.",
+     "regions": "WW",
+     "star": false,
+     "page": "Free films, music and books",
+     "section": "Free software",
+     "link": "https://freemoneyheckyeah.net/#media"
+    },
+    {
+     "name": "Audacity",
+     "url": "https://www.audacityteam.org",
+     "desc": "Free audio recorder and editor.",
+     "regions": "WW",
+     "star": false,
+     "page": "Free films, music and books",
+     "section": "Free software",
+     "link": "https://freemoneyheckyeah.net/#media"
+    },
+    {
+     "name": "OBS Studio",
+     "url": "https://obsproject.com",
+     "desc": "Free screen recording and live streaming.",
+     "regions": "WW",
+     "star": false,
+     "page": "Free films, music and books",
+     "section": "Free software",
+     "link": "https://freemoneyheckyeah.net/#media"
+    },
+    {
+     "name": "CS50",
+     "url": "https://www.edx.org/cs50",
+     "desc": "Harvard's famous intro to computer science, free.",
+     "regions": "WW",
+     "star": false,
+     "page": "Free learning",
+     "section": "Online courses",
+     "link": "https://freemoneyheckyeah.net/#learn"
+    },
+    {
+     "name": "MIT OpenCourseWare",
+     "url": "https://ocw.mit.edu",
+     "desc": "Free MIT course materials, no sign-up needed.",
+     "regions": "WW",
+     "star": false,
+     "page": "Free learning",
+     "section": "Online courses",
+     "link": "https://freemoneyheckyeah.net/#learn"
+    },
+    {
+     "name": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/training/",
+     "desc": "Free training for Microsoft and Azure certifications.",
+     "regions": "WW",
+     "star": false,
+     "page": "Free learning",
+     "section": "Online courses",
+     "link": "https://freemoneyheckyeah.net/#learn"
+    }
+   ],
+   "removed": []
+  },
+  {
+   "id": "2026-12-16T06-57-05-941Z",
+   "date": "2026-12-16",
+   "added": [
+    {
+     "name": "Secret Flying",
+     "url": "https://www.secretflying.com",
+     "desc": "Error fares and flash flight deals worldwide since 2014. Free plan.",
+     "regions": "WW",
+     "star": false,
+     "page": "Travel and transport",
+     "section": "Cheap flights",
+     "link": "https://freemoneyheckyeah.net/#travel"
+    },
+    {
+     "name": "PetrolSpy",
+     "url": "https://petrolspy.com.au",
+     "desc": "Live fuel prices across Australia.",
+     "regions": "AU",
+     "star": false,
+     "page": "Travel and transport",
+     "section": "Fuel prices",
+     "link": "https://freemoneyheckyeah.net/#travel"
+    },
+    {
+     "name": "Payoneer",
+     "url": "https://www.payoneer.com",
+     "desc": "Get paid by freelance platforms and foreign clients.",
+     "regions": "WW",
+     "star": false,
+     "page": "Tools and guides",
+     "section": "Getting paid",
+     "link": "https://freemoneyheckyeah.net/#tools"
+    },
+    {
+     "name": "impots.gouv.fr: revenus des plateformes",
+     "url": "https://www.impots.gouv.fr/particulier/questions/comment-declarer-mes-revenus-issus-de-leconomie-collaborative",
+     "desc": "French rules: occasional second-hand sales are usually tax-free, other platform income is not.",
+     "regions": "FR",
+     "star": false,
+     "page": "Tools and guides",
+     "section": "Taxes",
+     "link": "https://freemoneyheckyeah.net/#tools"
+    },
+    {
+     "name": "CRA: platform economy",
+     "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/platform-economy.html",
+     "desc": "Canadian tax rules for gig and platform income.",
+     "regions": "CA",
+     "star": false,
+     "page": "Tools and guides",
+     "section": "Taxes",
+     "link": "https://freemoneyheckyeah.net/#tools"
+    },
+    {
+     "name": "ATO: sharing economy",
+     "url": "https://www.ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/sharing-economy-and-tax",
+     "desc": "Australian tax rules for gig and sharing income.",
+     "regions": "AU",
+     "star": false,
+     "page": "Tools and guides",
+     "section": "Taxes",
+     "link": "https://freemoneyheckyeah.net/#tools"
+    }
+   ],
+   "removed": []
+  }
+ ]
+}
