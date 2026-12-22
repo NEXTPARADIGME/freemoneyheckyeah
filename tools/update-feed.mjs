@@ -8,6 +8,12 @@ import vm from 'node:vm';
 const SITE = 'https://freemoneyheckyeah.net';
 const KEEP = 60; // updates kept in the feed
 
+// Address of each theme's page, as listed in index.html: surveys -> /paid-surveys/.
+const table = fs.readFileSync(new URL('../index.html', import.meta.url), 'utf8').match(/const SLUGS = (\{[^}]*\})/);
+if (!table) console.warn('No SLUGS table in index.html: links will use the page ids.');
+const SLUGS = table ? vm.runInNewContext(`(${table[1]})`) : {};
+const pageLink = (id) => `${SITE}/${SLUGS[id] ?? id}/`;
+
 function load(file) {
   const window = {};
   if (!fs.existsSync(file)) return window;
@@ -23,7 +29,7 @@ function entries(win) {
         const [name, url, desc, regions, star] = it;
         map.set(name.trim().toLowerCase(), {
           name, url, desc, regions: regions || '', star: !!star,
-          page: page.title, section: section.h, link: `${SITE}/#${page.id}`,
+          page: page.title, section: section.h, link: pageLink(page.id),
         });
       }
     }

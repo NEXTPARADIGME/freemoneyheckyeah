@@ -8,11 +8,11 @@ import os from 'node:os';
 import path from 'node:path';
 
 const root = fs.mkdtempSync(path.join(os.tmpdir(), 'release bot '));
-let dir, latest, account, status;
+let dir, latest, date, account, status;
 
 const server = http.createServer((_, res) => {
   res.writeHead(status);
-  res.end(JSON.stringify({ updates: [{ id: latest, date: '2026-12-21', added: [], removed: [] }] }));
+  res.end(JSON.stringify({ updates: [{ id: latest, date, added: [], removed: [] }] }));
 }).listen(0, '127.0.0.1');
 await new Promise((resolve) => server.once('listening', resolve));
 after(() => { server.close(); fs.rmSync(root, { recursive: true }); });
@@ -29,7 +29,7 @@ beforeEach(() => {
   fs.mkdirSync(path.join(dir, 'node_modules/devvit/bin'), { recursive: true });
   fs.writeFileSync(path.join(dir, 'node_modules/devvit/package.json'), '{"type":"module"}');
   fs.writeFileSync(path.join(dir, 'node_modules/devvit/bin/devvit.js'), CLI);
-  [latest, account, status] = ['u1', 'u/FREEMONEYHECKYEAH', 200];
+  [latest, date, account, status] = ['u1', '2026-12-21', 'u/FREEMONEYHECKYEAH', 200];
 });
 
 const read = (name) => fs.existsSync(path.join(dir, name)) ? fs.readFileSync(path.join(dir, name), 'utf8') : '';
@@ -47,7 +47,7 @@ test('a new update is uploaded, then installed', async () => {
   assert.equal(await release(), 0);
   assert.deepEqual(calls(), ['whoami', 'upload', 'install freemoneyheckyeah']);
   assert.equal(JSON.parse(read('feed.json')).updates[0].id, 'u1');
-  assert.deepEqual(state(), { releasedId: 'u1' });
+  assert.deepEqual(Object.keys(state()), ['releasedFeed']);
 });
 
 test('nothing happens until the feed changes, unless forced', async () => {
@@ -60,6 +60,9 @@ test('nothing happens until the feed changes, unless forced', async () => {
   latest = 'u2';
   await release();
   assert.equal(calls().length, 9);
+  date = '2026-12-22'; // a correction to an update already sent
+  await release();
+  assert.equal(calls().length, 12);
 });
 
 test('another Reddit account stops the release before the upload', async () => {
@@ -76,7 +79,7 @@ test('a failed install is tried again, and the start of the failure is kept', as
   assert.equal(await release({ fail: 'upload' }), 1);
   assert.equal(state().failingSince, since);
   assert.equal(await release(), 0);
-  assert.deepEqual(state(), { releasedId: 'u1' });
+  assert.deepEqual(Object.keys(state()), ['releasedFeed']);
 });
 
 test('an unreachable feed changes nothing', async () => {
