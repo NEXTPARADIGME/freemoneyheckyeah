@@ -1,8 +1,9 @@
-// Sends new site changes to Reddit. When the site's change feed has a new update, this puts the feed inside
+// Sends new site changes to Reddit. When the site's change feed is different, this puts the feed inside
 // the app, uploads a new version and installs it on the subreddit; the app then posts the update.
 // Runs every hour on the owner's computer (see windows/schedule.ps1), where Devvit is logged in.
 // Usage: node release.mjs [--force]     --force releases even when the feed has nothing new
 import { spawnSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -78,13 +79,15 @@ const state = readState();
 try {
   const feed = await downloadFeed();
   const latest = feed.updates[0].id;
-  if (latest === state.releasedId && !process.argv.includes('--force')) {
+  // Covers the whole feed, so a correction to an older update is sent too.
+  const releasedFeed = createHash('sha256').update(JSON.stringify(feed)).digest('hex');
+  if (releasedFeed === state.releasedFeed && !process.argv.includes('--force')) {
     log(`Nothing new (latest update: ${latest})`);
   } else {
     release(feed);
     log(`Released update ${latest}`);
   }
-  writeState({ releasedId: latest });
+  writeState({ releasedFeed });
 } catch (err) {
   log(`Failed, next try in an hour: ${err.message}`);
   const failing = { ...state, failingSince: state.failingSince ?? Date.now() };

@@ -9,7 +9,7 @@ const WELCOME = 'Welcome to r/freemoneyheckyeah: start here';
 
 const update = (day, name) => ({
   id: `2026-12-${day}T06-52-50-688Z`, date: `2026-12-${day}`, removed: [],
-  added: [{ name, url: `https://${name}.example`, desc: 'd', regions: 'WW', star: false, page: 'P', section: 'S', link: 'https://freemoneyheckyeah.net/#p' }],
+  added: [{ name, url: `https://${name}.example`, desc: 'd', regions: 'WW', star: false, page: 'P', section: 'S', link: 'https://freemoneyheckyeah.net/p/' }],
 });
 const feed = { updates: [update(18, 'c'), update(17, 'b'), update(16, 'a')] };
 

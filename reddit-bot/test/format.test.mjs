@@ -4,21 +4,21 @@ import { load } from './load.mjs';
 
 const { postTitle, postBody } = await load('src/format.ts');
 
-const surveys = { page: 'Surveys', link: 'https://freemoneyheckyeah.net/#surveys' };
+const surveys = { page: 'Surveys', link: 'https://freemoneyheckyeah.net/paid-surveys/' };
 const update = {
   id: 'x', date: '2026-12-16',
   added: [
     { ...surveys, name: 'Prolific', url: 'https://www.prolific.com', desc: 'Research studies.', regions: 'WW', star: true, section: 'Survey panels' },
     { ...surveys, name: 'A', url: 'https://a.example', desc: 'a', regions: 'US UK', star: false, section: 'Apps' },
     { ...surveys, name: 'B_b', url: 'https://b.example/x_(y)', desc: 'b', regions: 'FR', star: false, section: 'Apps' },
-    { name: 'C', url: 'https://c.example', desc: 'c', regions: 'FR', star: false, page: 'Gigs', section: 'Local gigs', link: 'https://freemoneyheckyeah.net/#gigs' },
+    { name: 'C', url: 'https://c.example', desc: 'c', regions: 'FR', star: false, page: 'Gigs', section: 'Local gigs', link: 'https://freemoneyheckyeah.net/gigs/' },
   ],
   removed: [{ name: 'Shopkick', page: 'Cashback', reason: 'Closed in March 2026.' }],
 };
 const renamed = {
   id: 'y', date: '2026-12-20',
   added: [
-    { name: 'Evidation', url: 'https://my.evidation.com', desc: 'Formerly Achievement.', regions: 'US', star: true, page: 'Move and earn', section: 'Health and research', link: 'https://freemoneyheckyeah.net/#fitness' },
+    { name: 'Evidation', url: 'https://my.evidation.com', desc: 'Formerly Achievement.', regions: 'US', star: true, page: 'Move and earn', section: 'Health and research', link: 'https://freemoneyheckyeah.net/walk-and-earn/' },
     { ...surveys, name: 'Uswitch', url: 'https://www.uswitch.com', desc: 'Compare.', regions: 'UK', star: false, section: 'Bills' },
   ],
   removed: [{ name: 'Achievement by Evidation', page: 'Move and earn', reason: '' }],
@@ -34,7 +34,7 @@ test('removal-only title', () => {
 
 test('body groups new sites by page, with description, section and countries', () => {
   const body = postBody(update);
-  assert.match(body, /^## Added to \[Surveys\]\(https:\/\/freemoneyheckyeah\.net\/#surveys\)$/m);
+  assert.match(body, /^## Added to \[Surveys\]\(https:\/\/freemoneyheckyeah\.net\/paid-surveys\/\)$/m);
   assert.match(body, /^\* \*\*\[Prolific\]\(https:\/\/www\.prolific\.com\)\*\* ⭐ top pick: Research studies\. \*Survey panels · Worldwide\*$/m);
   assert.match(body, /\*Apps · US, UK\*/);
   assert.equal(body.match(/^## Added to /gm).length, 2);

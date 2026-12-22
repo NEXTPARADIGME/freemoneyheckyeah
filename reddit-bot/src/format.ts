@@ -98,6 +98,6 @@ export function postBody(u: Update): string {
   );
   let body = out.join('\n');
   // Reddit caps self posts at 40,000 characters.
-  if (body.length > 39000) body = `${body.slice(0, 38900)}\n\n…list cut, see the full update on ${link('the site', `${SITE}/#news`)}.`;
+  if (body.length > 39000) body = `${body.slice(0, 38900)}\n\n…list cut, see the full update on ${link('the site', `${SITE}/whats-new/`)}.`;
   return body;
 }

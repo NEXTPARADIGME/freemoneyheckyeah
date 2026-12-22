@@ -13,7 +13,7 @@
      "star": false,
      "page": "Sell and rent",
      "section": "Sell second-hand",
-     "link": "https://freemoneyheckyeah.net/#sell"
+     "link": "https://freemoneyheckyeah.net/sell-and-rent/"
     },
     {
      "name": "Stashbee",
@@ -23,7 +23,7 @@
      "star": false,
      "page": "Sell and rent",
      "section": "Rent out what you own",
-     "link": "https://freemoneyheckyeah.net/#sell"
+     "link": "https://freemoneyheckyeah.net/sell-and-rent/"
     },
     {
      "name": "Spacer",
@@ -33,7 +33,7 @@
      "star": false,
      "page": "Sell and rent",
      "section": "Rent out what you own",
-     "link": "https://freemoneyheckyeah.net/#sell"
+     "link": "https://freemoneyheckyeah.net/sell-and-rent/"
     },
     {
      "name": "Hygglo",
@@ -43,7 +43,7 @@
      "star": false,
      "page": "Sell and rent",
      "section": "Rent out what you own",
-     "link": "https://freemoneyheckyeah.net/#sell"
+     "link": "https://freemoneyheckyeah.net/sell-and-rent/"
     }
    ],
    "removed": []
@@ -60,7 +60,7 @@
      "star": false,
      "page": "Deals and price tracking",
      "section": "Deal communities",
-     "link": "https://freemoneyheckyeah.net/#deals"
+     "link": "https://freemoneyheckyeah.net/deals/"
     },
     {
      "name": "Pepper.com NL",
@@ -70,7 +70,7 @@
      "star": false,
      "page": "Deals and price tracking",
      "section": "Deal communities",
-     "link": "https://freemoneyheckyeah.net/#deals"
+     "link": "https://freemoneyheckyeah.net/deals/"
     }
    ],
    "removed": [
@@ -93,7 +93,7 @@
      "star": true,
      "page": "Move and earn",
      "section": "Health and research",
-     "link": "https://freemoneyheckyeah.net/#fitness"
+     "link": "https://freemoneyheckyeah.net/walk-and-earn/"
     },
     {
      "name": "reBuy",
@@ -103,7 +103,7 @@
      "star": false,
      "page": "Sell and rent",
      "section": "Sell second-hand",
-     "link": "https://freemoneyheckyeah.net/#sell"
+     "link": "https://freemoneyheckyeah.net/sell-and-rent/"
     },
     {
      "name": "Outschool",
@@ -113,7 +113,7 @@
      "star": false,
      "page": "Gigs and freelance",
      "section": "Teaching and tutoring",
-     "link": "https://freemoneyheckyeah.net/#gigs"
+     "link": "https://freemoneyheckyeah.net/gigs/"
     },
     {
      "name": "Uswitch",
@@ -123,7 +123,7 @@
      "star": false,
      "page": "Bills and benefits",
      "section": "Lower your bills",
-     "link": "https://freemoneyheckyeah.net/#aid"
+     "link": "https://freemoneyheckyeah.net/bills-and-benefits/"
     }
    ],
    "removed": [
@@ -146,7 +146,7 @@
      "star": false,
      "page": "Sell and rent",
      "section": "Sell second-hand",
-     "link": "https://freemoneyheckyeah.net/#sell"
+     "link": "https://freemoneyheckyeah.net/sell-and-rent/"
     },
     {
      "name": "World of Books Sell",
@@ -156,7 +156,7 @@
      "star": false,
      "page": "Sell and rent",
      "section": "Sell second-hand",
-     "link": "https://freemoneyheckyeah.net/#sell"
+     "link": "https://freemoneyheckyeah.net/sell-and-rent/"
     },
     {
      "name": "Pond5",
@@ -166,7 +166,7 @@
      "star": false,
      "page": "Sell and rent",
      "section": "Sell photos and designs",
-     "link": "https://freemoneyheckyeah.net/#sell"
+     "link": "https://freemoneyheckyeah.net/sell-and-rent/"
     },
     {
      "name": "Airbnb",
@@ -176,7 +176,7 @@
      "star": false,
      "page": "Sell and rent",
      "section": "Rent out what you own",
-     "link": "https://freemoneyheckyeah.net/#sell"
+     "link": "https://freemoneyheckyeah.net/sell-and-rent/"
     },
     {
      "name": "ecoATM",
@@ -186,7 +186,7 @@
      "star": false,
      "page": "Sell and rent",
      "section": "Recycle for money",
-     "link": "https://freemoneyheckyeah.net/#sell"
+     "link": "https://freemoneyheckyeah.net/sell-and-rent/"
     },
     {
      "name": "Stuvia",
@@ -196,7 +196,7 @@
      "star": false,
      "page": "Gigs and freelance",
      "section": "Teaching and tutoring",
-     "link": "https://freemoneyheckyeah.net/#gigs"
+     "link": "https://freemoneyheckyeah.net/gigs/"
     },
     {
      "name": "Instawork",
@@ -206,7 +206,7 @@
      "star": false,
      "page": "Gigs and freelance",
      "section": "Local gigs",
-     "link": "https://freemoneyheckyeah.net/#gigs"
+     "link": "https://freemoneyheckyeah.net/gigs/"
     },
     {
      "name": "Indeed Flex",
@@ -216,7 +216,7 @@
      "star": false,
      "page": "Gigs and freelance",
      "section": "Local gigs",
-     "link": "https://freemoneyheckyeah.net/#gigs"
+     "link": "https://freemoneyheckyeah.net/gigs/"
     },
     {
      "name": "Brigad",
@@ -226,7 +226,7 @@
      "star": false,
      "page": "Gigs and freelance",
      "section": "Local gigs",
-     "link": "https://freemoneyheckyeah.net/#gigs"
+     "link": "https://freemoneyheckyeah.net/gigs/"
     },
     {
      "name": "StaffMe",
@@ -236,7 +236,7 @@
      "star": false,
      "page": "Gigs and freelance",
      "section": "Local gigs",
-     "link": "https://freemoneyheckyeah.net/#gigs"
+     "link": "https://freemoneyheckyeah.net/gigs/"
     },
     {
      "name": "Patreon",
@@ -246,7 +246,7 @@
      "star": false,
      "page": "Gigs and freelance",
      "section": "Creator programs",
-     "link": "https://freemoneyheckyeah.net/#gigs"
+     "link": "https://freemoneyheckyeah.net/gigs/"
     }
    ],
    "removed": []
@@ -263,7 +263,7 @@
      "star": false,
      "page": "Food and groceries",
      "section": "Anti-waste food",
-     "link": "https://freemoneyheckyeah.net/#food"
+     "link": "https://freemoneyheckyeah.net/cheap-food/"
     },
     {
      "name": "Trolley.co.uk",
@@ -273,7 +273,7 @@
      "star": false,
      "page": "Food and groceries",
      "section": "Grocery offers",
-     "link": "https://freemoneyheckyeah.net/#food"
+     "link": "https://freemoneyheckyeah.net/cheap-food/"
     }
    ],
    "removed": []
@@ -290,7 +290,7 @@
      "star": false,
      "page": "Free films, music and books",
      "section": "Free streaming",
-     "link": "https://freemoneyheckyeah.net/#media"
+     "link": "https://freemoneyheckyeah.net/free-films-music-books/"
     },
     {
      "name": "ARD Mediathek",
@@ -300,7 +300,7 @@
      "star": false,
      "page": "Free films, music and books",
      "section": "Free streaming",
-     "link": "https://freemoneyheckyeah.net/#media"
+     "link": "https://freemoneyheckyeah.net/free-films-music-books/"
     },
     {
      "name": "CBC Gem",
@@ -310,7 +310,7 @@
      "star": false,
      "page": "Free films, music and books",
      "section": "Free streaming",
-     "link": "https://freemoneyheckyeah.net/#media"
+     "link": "https://freemoneyheckyeah.net/free-films-music-books/"
     },
     {
      "name": "ABC iview",
@@ -320,7 +320,7 @@
      "star": false,
      "page": "Free films, music and books",
      "section": "Free streaming",
-     "link": "https://freemoneyheckyeah.net/#media"
+     "link": "https://freemoneyheckyeah.net/free-films-music-books/"
     },
     {
      "name": "SBS On Demand",
@@ -330,7 +330,7 @@
      "star": false,
      "page": "Free films, music and books",
      "section": "Free streaming",
-     "link": "https://freemoneyheckyeah.net/#media"
+     "link": "https://freemoneyheckyeah.net/free-films-music-books/"
     },
     {
      "name": "Standard Ebooks",
@@ -340,7 +340,7 @@
      "star": false,
      "page": "Free films, music and books",
      "section": "Free books",
-     "link": "https://freemoneyheckyeah.net/#media"
+     "link": "https://freemoneyheckyeah.net/free-films-music-books/"
     },
     {
      "name": "Inkscape",
@@ -350,7 +350,7 @@
      "star": false,
      "page": "Free films, music and books",
      "section": "Free software",
-     "link": "https://freemoneyheckyeah.net/#media"
+     "link": "https://freemoneyheckyeah.net/free-films-music-books/"
     },
     {
      "name": "Blender",
@@ -360,7 +360,7 @@
      "star": false,
      "page": "Free films, music and books",
      "section": "Free software",
-     "link": "https://freemoneyheckyeah.net/#media"
+     "link": "https://freemoneyheckyeah.net/free-films-music-books/"
     },
     {
      "name": "Audacity",
@@ -370,7 +370,7 @@
      "star": false,
      "page": "Free films, music and books",
      "section": "Free software",
-     "link": "https://freemoneyheckyeah.net/#media"
+     "link": "https://freemoneyheckyeah.net/free-films-music-books/"
     },
     {
      "name": "OBS Studio",
@@ -380,7 +380,7 @@
      "star": false,
      "page": "Free films, music and books",
      "section": "Free software",
-     "link": "https://freemoneyheckyeah.net/#media"
+     "link": "https://freemoneyheckyeah.net/free-films-music-books/"
     },
     {
      "name": "CS50",
@@ -390,7 +390,7 @@
      "star": false,
      "page": "Free learning",
      "section": "Online courses",
-     "link": "https://freemoneyheckyeah.net/#learn"
+     "link": "https://freemoneyheckyeah.net/free-courses/"
     },
     {
      "name": "MIT OpenCourseWare",
@@ -400,7 +400,7 @@
      "star": false,
      "page": "Free learning",
      "section": "Online courses",
-     "link": "https://freemoneyheckyeah.net/#learn"
+     "link": "https://freemoneyheckyeah.net/free-courses/"
     },
     {
      "name": "Microsoft Learn",
@@ -410,7 +410,7 @@
      "star": false,
      "page": "Free learning",
      "section": "Online courses",
-     "link": "https://freemoneyheckyeah.net/#learn"
+     "link": "https://freemoneyheckyeah.net/free-courses/"
     }
    ],
    "removed": []
@@ -427,7 +427,7 @@
      "star": false,
      "page": "Travel and transport",
      "section": "Cheap flights",
-     "link": "https://freemoneyheckyeah.net/#travel"
+     "link": "https://freemoneyheckyeah.net/cheap-travel/"
     },
     {
      "name": "PetrolSpy",
@@ -437,7 +437,7 @@
      "star": false,
      "page": "Travel and transport",
      "section": "Fuel prices",
-     "link": "https://freemoneyheckyeah.net/#travel"
+     "link": "https://freemoneyheckyeah.net/cheap-travel/"
     },
     {
      "name": "Payoneer",
@@ -447,7 +447,7 @@
      "star": false,
      "page": "Tools and guides",
      "section": "Getting paid",
-     "link": "https://freemoneyheckyeah.net/#tools"
+     "link": "https://freemoneyheckyeah.net/guides/"
     },
     {
      "name": "impots.gouv.fr: revenus des plateformes",
@@ -457,7 +457,7 @@
      "star": false,
      "page": "Tools and guides",
      "section": "Taxes",
-     "link": "https://freemoneyheckyeah.net/#tools"
+     "link": "https://freemoneyheckyeah.net/guides/"
     },
     {
      "name": "CRA: platform economy",
@@ -467,7 +467,7 @@
      "star": false,
      "page": "Tools and guides",
      "section": "Taxes",
-     "link": "https://freemoneyheckyeah.net/#tools"
+     "link": "https://freemoneyheckyeah.net/guides/"
     },
     {
      "name": "ATO: sharing economy",
@@ -477,7 +477,7 @@
      "star": false,
      "page": "Tools and guides",
      "section": "Taxes",
-     "link": "https://freemoneyheckyeah.net/#tools"
+     "link": "https://freemoneyheckyeah.net/guides/"
     }
    ],
    "removed": []
