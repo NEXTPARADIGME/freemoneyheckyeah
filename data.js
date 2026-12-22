@@ -221,6 +221,7 @@ window.FMHY_PAGES = [
    ["eBay","https://www.ebay.com","Sell almost anything worldwide. No selling fees for private sellers in the UK.","WW",1],
    ["Facebook Marketplace","https://www.facebook.com/marketplace/","Local buying and selling.","WW"],
    ["Leboncoin","https://www.leboncoin.fr","France's biggest classifieds site.","FR"],
+   ["Kleinanzeigen","https://www.kleinanzeigen.de","Germany's biggest classifieds site.","DE"],
    ["Depop","https://www.depop.com","Fashion resale app. No selling fees in the UK, US and Australia, buyers pay a small fee.","US UK AU EU"],
    ["Poshmark","https://poshmark.com","Fashion resale marketplace.","US CA"],
    ["Mercari","https://www.mercari.com","Sell items with simple shipping labels.","US"],
@@ -247,6 +248,9 @@ window.FMHY_PAGES = [
    ["Turo","https://turo.com","Rent out your car.","US CA UK AU FR",1],
    ["Airbnb","https://www.airbnb.com/host/homes","Rent out a spare room or your home while you travel.","WW"],
    ["JustPark","https://www.justpark.com","Rent out your driveway or parking space.","UK"],
+   ["Stashbee","https://stashbee.com","Rent out a spare room, garage or loft as storage.","UK"],
+   ["Spacer","https://www.spacer.com.au","Rent out parking or storage space in Australia.","AU"],
+   ["Hygglo","https://hygglo.com","Rent out tools, cameras and gear to neighbours. The old Fat Llama site now leads here.","UK EU"],
    ["Neighbor","https://www.neighbor.com","Rent out storage space.","US"],
    ["Peerspace","https://www.peerspace.com","Rent your space for shoots and events.","US CA UK AU DE FR EU"]
   ]},
@@ -331,7 +335,7 @@ window.FMHY_PAGES = [
   { h: "Price history and alerts", items: [
    ["Keepa","https://keepa.com","Amazon price history and drop alerts in every Amazon country.","WW",1],
    ["camelcamelcamel","https://camelcamelcamel.com","Free Amazon price tracker with email alerts.","WW"],
-   ["Google Shopping","https://shopping.google.com","Compare prices across shops and track a product.","WW"]
+   ["Google Shopping","https://www.google.com/shopping","Compare prices across shops and track a product.","WW"]
   ]},
   { h: "Price comparison", items: [
    ["Idealo","https://www.idealo.fr","Price comparison in France, Germany and Europe.","FR DE EU",1],
@@ -613,6 +617,7 @@ window.FMHY_AVOID = {
 
 /* Changelog shown on the What's new page. Newest first. */
 window.FMHY_NEWS = [
+ ["2026-12-22","Added Kleinanzeigen (Germany), Stashbee (UK), Spacer (Australia) and Hygglo (UK and Nordics). Updated the Google Shopping link."],
  ["2026-12-21","Added Chollometro (Spain) and Pepper.com (Netherlands). Removed Sampler (sample boxes not arriving). Karma is now listed for Sweden only and Geev for France only."],
  ["2026-12-20","Added reBuy, Outschool and Uswitch. Achievement is now called Evidation. Updated selling fees for eBay UK and Depop, and countries for Peerspace and Pawshake."],
  ["2026-12-19","Added Swappa, World of Books Sell (formerly Ziffit), ecoATM, Airbnb hosting, Pond5, Instawork, Indeed Flex, Brigad, StaffMe, Stuvia and Patreon. ShopBack now also listed for the US."],
