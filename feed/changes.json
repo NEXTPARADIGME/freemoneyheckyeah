@@ -2,6 +2,33 @@
  "site": "https://freemoneyheckyeah.net",
  "updates": [
   {
+   "id": "2026-12-23T06-51-52-792Z",
+   "date": "2026-12-23",
+   "added": [
+    {
+     "name": "ZDF Mediathek",
+     "url": "https://www.zdf.de",
+     "desc": "German public broadcaster ZDF on demand, free.",
+     "regions": "DE",
+     "star": false,
+     "page": "Free films, music and books",
+     "section": "Free streaming",
+     "link": "https://freemoneyheckyeah.net/free-films-music-books/"
+    },
+    {
+     "name": "OpenLearn",
+     "url": "https://www.open.edu/openlearn/",
+     "desc": "Hundreds of free short courses from the Open University, most with a free badge or certificate.",
+     "regions": "WW",
+     "star": false,
+     "page": "Free learning",
+     "section": "Online courses",
+     "link": "https://freemoneyheckyeah.net/free-courses/"
+    }
+   ],
+   "removed": []
+  },
+  {
    "id": "2026-12-22T06-52-31-111Z",
    "date": "2026-12-22",
    "added": [
