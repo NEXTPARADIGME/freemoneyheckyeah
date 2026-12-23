@@ -499,6 +499,7 @@ window.FMHY_PAGES = [
    ["Kanopy","https://www.kanopy.com","Free films with a library card.","US CA UK AU"],
    ["ITVX","https://www.itv.com/watch","Free British TV and films with ads.","UK"],
    ["ARD Mediathek","https://www.ardmediathek.de","German public TV on demand, free.","DE"],
+   ["ZDF Mediathek","https://www.zdf.de","German public broadcaster ZDF on demand, free.","DE"],
    ["CBC Gem","https://gem.cbc.ca","Canadian public TV, free with ads.","CA"],
    ["ABC iview","https://iview.abc.net.au","Australian public TV on demand, free.","AU"],
    ["SBS On Demand","https://www.sbs.com.au/ondemand","Free Australian streaming of shows, films and sport.","AU"]
@@ -544,6 +545,7 @@ window.FMHY_PAGES = [
    ["HubSpot Academy","https://academy.hubspot.com","Free marketing and sales certificates.","WW"],
    ["CS50","https://www.edx.org/cs50","Harvard's famous intro to computer science, free.","WW"],
    ["MIT OpenCourseWare","https://ocw.mit.edu","Free MIT course materials, no sign-up needed.","WW"],
+   ["OpenLearn","https://www.open.edu/openlearn/","Hundreds of free short courses from the Open University, most with a free badge or certificate.","WW"],
    ["Microsoft Learn","https://learn.microsoft.com/training/","Free training for Microsoft and Azure certifications.","WW"]
   ]},
   { h: "Languages", items: [
@@ -617,6 +619,7 @@ window.FMHY_AVOID = {
 
 /* Changelog shown on the What's new page. Newest first. */
 window.FMHY_NEWS = [
+ ["2026-12-23","Added ZDF Mediathek (Germany) and OpenLearn (free Open University courses)."],
  ["2026-12-22","Added Kleinanzeigen (Germany), Stashbee (UK), Spacer (Australia) and Hygglo (UK and Nordics). Updated the Google Shopping link."],
  ["2026-12-21","Added Chollometro (Spain) and Pepper.com (Netherlands). Removed Sampler (sample boxes not arriving). Karma is now listed for Sweden only and Geev for France only."],
  ["2026-12-20","Added reBuy, Outschool and Uswitch. Achievement is now called Evidation. Updated selling fees for eBay UK and Depop, and countries for Peerspace and Pawshake."],
