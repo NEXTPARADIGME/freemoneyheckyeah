@@ -2,6 +2,43 @@
  "site": "https://freemoneyheckyeah.net",
  "updates": [
   {
+   "id": "2026-12-24T06-51-26-240Z",
+   "date": "2026-12-24",
+   "added": [
+    {
+     "name": "Payment and Service Finder",
+     "url": "https://www.servicesaustralia.gov.au/payment-and-service-finder",
+     "desc": "Official Australian tool to estimate Centrelink and family payments.",
+     "regions": "AU",
+     "star": true,
+     "page": "Bills and benefits",
+     "section": "Benefit checkers",
+     "link": "https://freemoneyheckyeah.net/bills-and-benefits/"
+    },
+    {
+     "name": "CHECK24",
+     "url": "https://www.check24.de",
+     "desc": "Free German comparison for electricity, gas and more.",
+     "regions": "DE",
+     "star": false,
+     "page": "Bills and benefits",
+     "section": "Lower your bills",
+     "link": "https://freemoneyheckyeah.net/bills-and-benefits/"
+    },
+    {
+     "name": "Energy Made Easy",
+     "url": "https://www.energymadeeasy.gov.au",
+     "desc": "Free official Australian energy plan comparison.",
+     "regions": "AU",
+     "star": false,
+     "page": "Bills and benefits",
+     "section": "Lower your bills",
+     "link": "https://freemoneyheckyeah.net/bills-and-benefits/"
+    }
+   ],
+   "removed": []
+  },
+  {
    "id": "2026-12-23T06-51-52-792Z",
    "date": "2026-12-23",
    "added": [
