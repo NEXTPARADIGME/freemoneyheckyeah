@@ -414,12 +414,15 @@ window.FMHY_PAGES = [
    ["USAGov benefits","https://www.usa.gov/benefits","Official US benefit finder.","US",1],
    ["Turn2us","https://www.turn2us.org.uk","UK charity benefits calculator and grants search.","UK",1],
    ["entitledto","https://www.entitledto.co.uk","Free UK benefits calculator.","UK"],
-   ["Benefits Finder Canada","https://www.canada.ca/en/services/benefits/finder.html","Official Canadian benefits finder.","CA"]
+   ["Benefits Finder Canada","https://www.canada.ca/en/services/benefits/finder.html","Official Canadian benefits finder.","CA"],
+   ["Payment and Service Finder","https://www.servicesaustralia.gov.au/payment-and-service-finder","Official Australian tool to estimate Centrelink and family payments.","AU",1]
   ]},
   { h: "Lower your bills", items: [
    ["Energie-Info","https://www.energie-info.fr","Official French energy offer comparator.","FR",1],
    ["Ofgem","https://www.ofgem.gov.uk","Official UK advice on energy switching and help.","UK"],
    ["Uswitch","https://www.uswitch.com","Free UK comparison for energy, broadband and mobile deals.","UK"],
+   ["CHECK24","https://www.check24.de","Free German comparison for electricity, gas and more.","DE"],
+   ["Energy Made Easy","https://www.energymadeeasy.gov.au","Free official Australian energy plan comparison.","AU"],
    ["JustWatch","https://www.justwatch.com","See which streaming service has a film, so you keep only one subscription.","WW"]
   ]}
  ]
@@ -619,6 +622,7 @@ window.FMHY_AVOID = {
 
 /* Changelog shown on the What's new page. Newest first. */
 window.FMHY_NEWS = [
+ ["2026-12-24","Added Payment and Service Finder and Energy Made Easy (official Australian tools) and CHECK24 (Germany)."],
  ["2026-12-23","Added ZDF Mediathek (Germany) and OpenLearn (free Open University courses)."],
  ["2026-12-22","Added Kleinanzeigen (Germany), Stashbee (UK), Spacer (Australia) and Hygglo (UK and Nordics). Updated the Google Shopping link."],
  ["2026-12-21","Added Chollometro (Spain) and Pepper.com (Netherlands). Removed Sampler (sample boxes not arriving). Karma is now listed for Sweden only and Geev for France only."],
