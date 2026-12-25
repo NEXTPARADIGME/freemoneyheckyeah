@@ -58,7 +58,7 @@ window.FMHY_PAGES = [
    ["DataAnnotation","https://www.dataannotation.tech","Writing and coding tasks to train chatbots, paid hourly.","US UK CA AU",1],
    ["Outlier","https://outlier.ai","AI training projects for generalists and experts. Took over from Remotasks.","WW"],
    ["Alignerr","https://www.alignerr.com","Expert AI training work in many subjects.","WW"],
-   ["Mercor","https://mercor.com","Higher-paid AI training contracts for skilled professionals.","WW"],
+   ["Mercor","https://mercor.com","Higher-paid AI training contracts for skilled professionals. Some projects were paused after a security incident in December 2026.","WW"],
    ["Appen Experts","https://appenexperts.com","Appen's contributor platform for paid AI training work, formerly CrowdGen and Appen Connect.","WW"],
    ["TELUS Digital AI Community","https://jobs.telusdigital.com/search/jobs?cfm5=AI+Community&ns_category=ai-community","Search rater, map and data projects, often part-time.","WW"]
   ]},
@@ -622,6 +622,7 @@ window.FMHY_AVOID = {
 
 /* Changelog shown on the What's new page. Newest first. */
 window.FMHY_NEWS = [
+ ["2026-12-25","Mercor: added a note that some clients paused projects after a security incident in December 2026."],
  ["2026-12-24","Added Payment and Service Finder and Energy Made Easy (official Australian tools) and CHECK24 (Germany)."],
  ["2026-12-23","Added ZDF Mediathek (Germany) and OpenLearn (free Open University courses)."],
  ["2026-12-22","Added Kleinanzeigen (Germany), Stashbee (UK), Spacer (Australia) and Hygglo (UK and Nordics). Updated the Google Shopping link."],
