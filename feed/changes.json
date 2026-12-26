@@ -2,6 +2,49 @@
  "site": "https://freemoneyheckyeah.net",
  "updates": [
   {
+   "id": "2026-12-26T06-52-59-199Z",
+   "date": "2026-12-26",
+   "added": [
+    {
+     "name": "Roamler",
+     "url": "https://www.roamler.com",
+     "desc": "Store checks and product photos in shops near you, paid by bank or PayPal.",
+     "regions": "UK FR DE EU",
+     "star": false,
+     "page": "Tasks and microtasks",
+     "section": "Field tasks and mystery shopping",
+     "link": "https://freemoneyheckyeah.net/microtasks/"
+    },
+    {
+     "name": "Shipt",
+     "url": "https://www.shipt.com/be-a-shopper/",
+     "desc": "Shop and deliver groceries for Target and other stores. New shoppers are accepted based on local need.",
+     "regions": "US",
+     "star": false,
+     "page": "Gigs and freelance",
+     "section": "Delivery and driving",
+     "link": "https://freemoneyheckyeah.net/gigs/"
+    },
+    {
+     "name": "Lyft",
+     "url": "https://www.lyft.com/driver",
+     "desc": "Drive passengers in your own car.",
+     "regions": "US CA",
+     "star": false,
+     "page": "Gigs and freelance",
+     "section": "Delivery and driving",
+     "link": "https://freemoneyheckyeah.net/gigs/"
+    }
+   ],
+   "removed": [
+    {
+     "name": "Scribie",
+     "page": "Tasks and microtasks",
+     "reason": "Transcription site. In December 2026 it shows no way for new transcribers to sign up, and applications are reported as paused."
+    }
+   ]
+  },
+  {
    "id": "2026-12-24T06-51-26-240Z",
    "date": "2026-12-24",
    "added": [
