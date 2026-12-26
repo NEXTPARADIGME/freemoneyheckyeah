@@ -76,7 +76,6 @@ window.FMHY_PAGES = [
    ["Rev","https://www.rev.com/freelancers","Transcribe and caption audio, paid weekly by PayPal. New applicants may join a waitlist.","WW",1],
    ["TranscribeMe","https://www.transcribeme.com","Short audio clips, a good entry point.","WW"],
    ["GoTranscript","https://gotranscript.com","Transcription and translation work for beginners.","WW"],
-   ["Scribie","https://scribie.com","Short files, low barrier to start.","WW"],
    ["Verbit","https://verbit.ai","Transcription work for the professional market.","WW"],
    ["CastingWords","https://castingwords.com","Transcription tasks, US-based workers.","US"],
    ["Happy Scribe","https://www.happyscribe.com","Freelance proofreading of transcripts and subtitles.","WW"]
@@ -86,7 +85,8 @@ window.FMHY_PAGES = [
    ["MSPA Americas","https://mspa-americas.org","Trade body listing legit mystery shopping companies.","US CA",1],
    ["BARE International","https://www.bareinternational.com","Mystery shopping in hotels, shops and restaurants.","WW"],
    ["Market Force","https://www.marketforce.com","Mystery shops for big retail and restaurant chains.","US CA UK"],
-   ["Sinclair Customer Metrics","https://www.sinclaircustomermetrics.com","Mystery shopping for retailers and banks.","US"]
+   ["Sinclair Customer Metrics","https://www.sinclaircustomermetrics.com","Mystery shopping for retailers and banks.","US"],
+   ["Roamler","https://www.roamler.com","Store checks and product photos in shops near you, paid by bank or PayPal.","UK FR DE EU"]
   ]}
  ]
 },
@@ -306,7 +306,9 @@ window.FMHY_PAGES = [
    ["Uber","https://www.uber.com","Drive or deliver with Uber Eats on your own schedule.","WW",1],
    ["DoorDash","https://www.doordash.com","Food delivery in the US, Canada, Australia and more.","US CA AU"],
    ["Deliveroo","https://deliveroo.co.uk","Food delivery by bike, scooter or car.","UK FR EU"],
-   ["Instacart","https://www.instacart.com","Shop and deliver groceries.","US CA"]
+   ["Instacart","https://www.instacart.com","Shop and deliver groceries.","US CA"],
+   ["Shipt","https://www.shipt.com/be-a-shopper/","Shop and deliver groceries for Target and other stores. New shoppers are accepted based on local need.","US"],
+   ["Lyft","https://www.lyft.com/driver","Drive passengers in your own car.","US CA"]
   ]},
   { h: "Creator programs", items: [
    ["YouTube Partner Program","https://www.youtube.com/creators/","Earn from ads and memberships on your videos.","WW",1],
@@ -604,6 +606,7 @@ window.FMHY_AVOID = {
   ["Recruiting is the main way to earn","That is a pyramid or multi-level marketing scheme."]
  ],
  graveyard: [
+  ["Scribie","Transcription site. In December 2026 it shows no way for new transcribers to sign up, and applications are reported as paused."],
   ["Sampler","Free samples app. Since 2024 many users report sample boxes that never ship, and there is little sign of activity."],
   ["Amazon Mechanical Turk","Microtask marketplace, closed for good on 30 September 2026."],
   ["Freecash","Removed from the App Store and Google Play in April 2026 for misleading marketing. Not listed while that stands."],
@@ -622,6 +625,7 @@ window.FMHY_AVOID = {
 
 /* Changelog shown on the What's new page. Newest first. */
 window.FMHY_NEWS = [
+ ["2026-12-26","Added Roamler, Shipt and Lyft. Removed Scribie: new transcribers cannot sign up at the moment."],
  ["2026-12-25","Mercor: added a note that some clients paused projects after a security incident in December 2026."],
  ["2026-12-24","Added Payment and Service Finder and Energy Made Easy (official Australian tools) and CHECK24 (Germany)."],
  ["2026-12-23","Added ZDF Mediathek (Germany) and OpenLearn (free Open University courses)."],
