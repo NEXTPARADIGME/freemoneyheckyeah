@@ -2,6 +2,93 @@
  "site": "https://freemoneyheckyeah.net",
  "updates": [
   {
+   "id": "2026-12-27T06-51-56-757Z",
+   "date": "2026-12-27",
+   "added": [
+    {
+     "name": "Gumtree",
+     "url": "https://www.gumtree.com",
+     "desc": "Local classifieds across the UK.",
+     "regions": "UK",
+     "star": false,
+     "page": "Sell and rent",
+     "section": "Sell second-hand",
+     "link": "https://freemoneyheckyeah.net/sell-and-rent/"
+    },
+    {
+     "name": "Gumtree Australia",
+     "url": "https://www.gumtree.com.au",
+     "desc": "Local classifieds across Australia.",
+     "regions": "AU",
+     "star": false,
+     "page": "Sell and rent",
+     "section": "Sell second-hand",
+     "link": "https://freemoneyheckyeah.net/sell-and-rent/"
+    },
+    {
+     "name": "OfferUp",
+     "url": "https://offerup.com",
+     "desc": "Buy and sell locally in the US.",
+     "regions": "US",
+     "star": false,
+     "page": "Sell and rent",
+     "section": "Sell second-hand",
+     "link": "https://freemoneyheckyeah.net/sell-and-rent/"
+    },
+    {
+     "name": "Kijiji",
+     "url": "https://www.kijiji.ca",
+     "desc": "Canada's biggest classifieds site.",
+     "regions": "CA",
+     "star": false,
+     "page": "Sell and rent",
+     "section": "Sell second-hand",
+     "link": "https://freemoneyheckyeah.net/sell-and-rent/"
+    },
+    {
+     "name": "Wallapop",
+     "url": "https://es.wallapop.com",
+     "desc": "Spain's main second-hand app.",
+     "regions": "EU",
+     "star": false,
+     "page": "Sell and rent",
+     "section": "Sell second-hand",
+     "link": "https://freemoneyheckyeah.net/sell-and-rent/"
+    },
+    {
+     "name": "Marktplaats",
+     "url": "https://www.marktplaats.nl",
+     "desc": "The Netherlands' biggest classifieds site.",
+     "regions": "EU",
+     "star": false,
+     "page": "Sell and rent",
+     "section": "Sell second-hand",
+     "link": "https://freemoneyheckyeah.net/sell-and-rent/"
+    },
+    {
+     "name": "Carousell",
+     "url": "https://www.carousell.sg",
+     "desc": "Second-hand marketplace in Southeast Asia, Hong Kong and Taiwan.",
+     "regions": "AS",
+     "star": false,
+     "page": "Sell and rent",
+     "section": "Sell second-hand",
+     "link": "https://freemoneyheckyeah.net/sell-and-rent/"
+    },
+    {
+     "name": "Vestiaire Collective",
+     "url": "https://www.vestiairecollective.com",
+     "desc": "Sell pre-owned designer and luxury fashion. Items are checked before they ship.",
+     "regions": "WW",
+     "star": false,
+     "page": "Sell and rent",
+     "section": "Sell second-hand",
+     "link": "https://freemoneyheckyeah.net/sell-and-rent/"
+    }
+   ],
+   "removed": []
+  },
+  {
    "id": "2026-12-26T06-52-59-199Z",
    "date": "2026-12-26",
    "added": [
