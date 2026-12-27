@@ -222,7 +222,15 @@ window.FMHY_PAGES = [
    ["Facebook Marketplace","https://www.facebook.com/marketplace/","Local buying and selling.","WW"],
    ["Leboncoin","https://www.leboncoin.fr","France's biggest classifieds site.","FR"],
    ["Kleinanzeigen","https://www.kleinanzeigen.de","Germany's biggest classifieds site.","DE"],
+   ["Gumtree","https://www.gumtree.com","Local classifieds across the UK.","UK"],
+   ["Gumtree Australia","https://www.gumtree.com.au","Local classifieds across Australia.","AU"],
+   ["OfferUp","https://offerup.com","Buy and sell locally in the US.","US"],
+   ["Kijiji","https://www.kijiji.ca","Canada's biggest classifieds site.","CA"],
+   ["Wallapop","https://es.wallapop.com","Spain's main second-hand app.","EU"],
+   ["Marktplaats","https://www.marktplaats.nl","The Netherlands' biggest classifieds site.","EU"],
+   ["Carousell","https://www.carousell.sg","Second-hand marketplace in Southeast Asia, Hong Kong and Taiwan.","AS"],
    ["Depop","https://www.depop.com","Fashion resale app. No selling fees in the UK, US and Australia, buyers pay a small fee.","US UK AU EU"],
+   ["Vestiaire Collective","https://www.vestiairecollective.com","Sell pre-owned designer and luxury fashion. Items are checked before they ship.","WW"],
    ["Poshmark","https://poshmark.com","Fashion resale marketplace.","US CA"],
    ["Mercari","https://www.mercari.com","Sell items with simple shipping labels.","US"],
    ["Swappa","https://swappa.com","Sell your used phone directly to buyers, low 3% fee.","US"],
@@ -230,7 +238,7 @@ window.FMHY_PAGES = [
    ["World of Books Sell","https://sell.worldofbooks.com/en-gb","Formerly Ziffit. Scan barcodes of books, CDs and games, send them free.","UK"],
    ["Momox","https://www.momox.de","Sell books, games and clothes by scanning barcodes.","DE FR EU"],
    ["reBuy","https://www.rebuy.de/verkaufen","Sell used phones, tech, books and games by post.","DE"],
-   ["Gazelle","https://www.gazelle.com","Sell used phones and tablets.","US"],
+   ["Gazelle","https://www.gazelle.com/trade-in","Sell used phones and tablets.","US"],
    ["ThredUp","https://www.thredup.com","Send a bag of clothes, they sell it for you.","US"]
   ]},
   { h: "Sell photos and designs", items: [
@@ -625,6 +633,7 @@ window.FMHY_AVOID = {
 
 /* Changelog shown on the What's new page. Newest first. */
 window.FMHY_NEWS = [
+ ["2026-12-27","Added 8 second-hand marketplaces: Gumtree (UK and Australia), OfferUp, Kijiji, Wallapop, Marktplaats, Carousell and Vestiaire Collective. Gazelle now links straight to its trade-in page."],
  ["2026-12-26","Added Roamler, Shipt and Lyft. Removed Scribie: new transcribers cannot sign up at the moment."],
  ["2026-12-25","Mercor: added a note that some clients paused projects after a security incident in December 2026."],
  ["2026-12-24","Added Payment and Service Finder and Energy Made Easy (official Australian tools) and CHECK24 (Germany)."],
