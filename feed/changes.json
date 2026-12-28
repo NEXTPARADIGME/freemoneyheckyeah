@@ -2,6 +2,43 @@
  "site": "https://freemoneyheckyeah.net",
  "updates": [
   {
+   "id": "2026-12-28T06-52-18-772Z",
+   "date": "2026-12-28",
+   "added": [
+    {
+     "name": "ComeUp",
+     "url": "https://comeup.com/fr",
+     "desc": "French marketplace for small freelance services, formerly 5euros.com.",
+     "regions": "FR",
+     "star": false,
+     "page": "Gigs and freelance",
+     "section": "Freelance marketplaces",
+     "link": "https://freemoneyheckyeah.net/gigs/"
+    },
+    {
+     "name": "Codeur.com",
+     "url": "https://www.codeur.com",
+     "desc": "French site where clients post projects and freelancers send quotes.",
+     "regions": "FR",
+     "star": false,
+     "page": "Gigs and freelance",
+     "section": "Freelance marketplaces",
+     "link": "https://freemoneyheckyeah.net/gigs/"
+    },
+    {
+     "name": "Buy Me a Coffee",
+     "url": "https://buymeacoffee.com",
+     "desc": "One-off tips and memberships from your supporters.",
+     "regions": "WW",
+     "star": false,
+     "page": "Gigs and freelance",
+     "section": "Creator programs",
+     "link": "https://freemoneyheckyeah.net/gigs/"
+    }
+   ],
+   "removed": []
+  },
+  {
    "id": "2026-12-27T06-51-56-757Z",
    "date": "2026-12-27",
    "added": [
