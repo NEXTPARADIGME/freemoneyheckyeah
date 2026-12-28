@@ -280,14 +280,16 @@ window.FMHY_PAGES = [
    ["Freelancer","https://www.freelancer.com","Bid on projects in every field.","WW"],
    ["PeoplePerHour","https://www.peopleperhour.com","UK-born freelance marketplace.","UK WW"],
    ["Malt","https://www.malt.com","Freelance platform popular in France and Europe.","FR EU"],
-   ["Contra","https://contra.com","Commission-free freelance profiles.","WW"]
+   ["Contra","https://contra.com","Commission-free freelance profiles.","WW"],
+   ["ComeUp","https://comeup.com/fr","French marketplace for small freelance services, formerly 5euros.com.","FR"],
+   ["Codeur.com","https://www.codeur.com","French site where clients post projects and freelancers send quotes.","FR"]
   ]},
   { h: "Teaching and tutoring", items: [
    ["Preply","https://preply.com","Teach languages and school subjects online.","WW",1],
    ["italki","https://www.italki.com","Language teaching marketplace.","WW"],
    ["Cambly","https://www.cambly.com","Casual English conversation with learners.","WW"],
    ["Superprof","https://www.superprof.com","Find private students online or locally.","WW"],
-   ["Outschool","https://teach.outschool.com/getting-started/","Teach small online classes to kids on any subject you know well. No teaching diploma needed.","US CA UK AU"],
+   ["Outschool","https://outschool.com/educators/home","Teach small online classes to kids on any subject you know well. No teaching diploma needed.","US CA UK AU"],
    ["Wyzant","https://www.wyzant.com","US tutoring marketplace.","US"],
    ["Stuvia","https://www.stuvia.com","Sell your study notes and summaries to other students.","EU UK US CA"]
   ]},
@@ -323,6 +325,7 @@ window.FMHY_PAGES = [
    ["Twitch Affiliate","https://www.twitch.tv/creatorcamp/","Earn from subs and bits while streaming.","WW"],
    ["Substack","https://substack.com","Paid newsletters you write yourself.","WW"],
    ["Ko-fi","https://ko-fi.com","Tips, memberships and shop for creators.","WW"],
+   ["Buy Me a Coffee","https://buymeacoffee.com","One-off tips and memberships from your supporters.","WW"],
    ["Patreon","https://www.patreon.com","Monthly memberships from your fans.","WW"]
   ]}
  ]
@@ -633,6 +636,7 @@ window.FMHY_AVOID = {
 
 /* Changelog shown on the What's new page. Newest first. */
 window.FMHY_NEWS = [
+ ["2026-12-28","Added ComeUp, Codeur.com and Buy Me a Coffee. Updated the Outschool link to its new teacher page."],
  ["2026-12-27","Added 8 second-hand marketplaces: Gumtree (UK and Australia), OfferUp, Kijiji, Wallapop, Marktplaats, Carousell and Vestiaire Collective. Gazelle now links straight to its trade-in page."],
  ["2026-12-26","Added Roamler, Shipt and Lyft. Removed Scribie: new transcribers cannot sign up at the moment."],
  ["2026-12-25","Mercor: added a note that some clients paused projects after a security incident in December 2026."],
