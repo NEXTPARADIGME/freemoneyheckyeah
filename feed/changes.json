@@ -2,6 +2,53 @@
  "site": "https://freemoneyheckyeah.net",
  "updates": [
   {
+   "id": "2026-12-29T06-51-47-215Z",
+   "date": "2026-12-29",
+   "added": [
+    {
+     "name": "Lidl Plus",
+     "url": "https://www.lidl.de/c/lidl-plus/s10007388",
+     "desc": "Free Lidl app with weekly coupons and personal discounts. The same app works in most European countries.",
+     "regions": "DE EU",
+     "star": false,
+     "page": "Food and groceries",
+     "section": "Grocery offers",
+     "link": "https://freemoneyheckyeah.net/cheap-food/"
+    },
+    {
+     "name": "Lidl Plus UK",
+     "url": "https://www.lidl.co.uk/lidl-plus",
+     "desc": "Lidl's free rewards app in the UK, with weekly coupons and personal offers.",
+     "regions": "UK",
+     "star": false,
+     "page": "Food and groceries",
+     "section": "Grocery offers",
+     "link": "https://freemoneyheckyeah.net/cheap-food/"
+    },
+    {
+     "name": "Omio",
+     "url": "https://www.omio.com",
+     "desc": "Compare trains, buses, flights and ferries in one search, mainly in Europe and the US.",
+     "regions": "EU UK US",
+     "star": false,
+     "page": "Travel and transport",
+     "section": "Cheaper trips",
+     "link": "https://freemoneyheckyeah.net/cheap-travel/"
+    },
+    {
+     "name": "Wanderu",
+     "url": "https://www.wanderu.com",
+     "desc": "Compare bus and train prices from 400+ companies, including Greyhound, Amtrak and FlixBus.",
+     "regions": "US CA",
+     "star": false,
+     "page": "Travel and transport",
+     "section": "Cheaper trips",
+     "link": "https://freemoneyheckyeah.net/cheap-travel/"
+    }
+   ],
+   "removed": []
+  },
+  {
    "id": "2026-12-28T06-52-18-772Z",
    "date": "2026-12-28",
    "added": [
