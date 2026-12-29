@@ -382,7 +382,9 @@ window.FMHY_PAGES = [
    ["Checkout 51","https://www.checkout51.com","Weekly grocery cashback offers.","US CA"],
    ["Flipp","https://flipp.com","All the weekly supermarket flyers in one app.","US CA"],
    ["Trolley.co.uk","https://www.trolley.co.uk","Free UK supermarket price comparison across 14+ stores.","UK"],
-   ["Bonial","https://www.bonial.fr","Supermarket catalogues and promotions in France.","FR"]
+   ["Bonial","https://www.bonial.fr","Supermarket catalogues and promotions in France.","FR"],
+   ["Lidl Plus","https://www.lidl.de/c/lidl-plus/s10007388","Free Lidl app with weekly coupons and personal discounts. The same app works in most European countries.","DE EU"],
+   ["Lidl Plus UK","https://www.lidl.co.uk/lidl-plus","Lidl's free rewards app in the UK, with weekly coupons and personal offers.","UK"]
   ]}
  ]
 },
@@ -408,6 +410,8 @@ window.FMHY_PAGES = [
    ["BlaBlaCar","https://www.blablacar.com","Share car rides and costs between cities.","EU UK WW",1],
    ["FlixBus","https://www.flixbus.com","Cheap long-distance buses.","EU US"],
    ["Trainline","https://www.thetrainline.com","Compare train tickets across Europe.","EU UK"],
+   ["Omio","https://www.omio.com","Compare trains, buses, flights and ferries in one search, mainly in Europe and the US.","EU UK US"],
+   ["Wanderu","https://www.wanderu.com","Compare bus and train prices from 400+ companies, including Greyhound, Amtrak and FlixBus.","US CA"],
    ["Couchers","https://couchers.org","Free, non-profit way to stay with locals while travelling.","WW"],
    ["Trusted Housesitters","https://www.trustedhousesitters.com","Free stays in exchange for looking after pets. The membership is paid.","WW"]
   ]},
@@ -636,6 +640,7 @@ window.FMHY_AVOID = {
 
 /* Changelog shown on the What's new page. Newest first. */
 window.FMHY_NEWS = [
+ ["2026-12-29","Added Lidl Plus (Germany, Europe and UK), Omio and Wanderu."],
  ["2026-12-28","Added ComeUp, Codeur.com and Buy Me a Coffee. Updated the Outschool link to its new teacher page."],
  ["2026-12-27","Added 8 second-hand marketplaces: Gumtree (UK and Australia), OfferUp, Kijiji, Wallapop, Marktplaats, Carousell and Vestiaire Collective. Gazelle now links straight to its trade-in page."],
  ["2026-12-26","Added Roamler, Shipt and Lyft. Removed Scribie: new transcribers cannot sign up at the moment."],
