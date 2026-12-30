@@ -460,10 +460,11 @@ window.FMHY_PAGES = [
   { h: "Free samples", items: [
    ["PINCHme","https://www.pinchme.com","Free full-size and sample products in exchange for feedback.","US",1],
    ["Sampleo","https://www.sampleo.com","Free product tests from brands in France.","FR"],
+   ["Latest Free Stuff","https://www.latestfreestuff.co.uk","UK freebies and samples, checked and updated every day.","UK"],
    ["r/freebies","https://www.reddit.com/r/freebies/","Daily free samples and offers posted by users.","WW"]
   ]},
   { h: "Product testing", items: [
-   ["trnd","https://www.trnd.com","Test new products for free and share your opinion.","EU",1],
+   ["trnd","https://www.trnd.com","Test new products for free and share your opinion, in 14 European countries.","EU UK",1],
    ["BzzAgent","https://www.bzzagent.com","Free products to try and review.","US CA UK"],
    ["Influenster","https://www.influenster.com","Free product boxes for reviewers.","US CA"],
    ["Toluna product tests","https://www.toluna.com","Panel members are sometimes sent products to test at home.","WW"]
@@ -471,7 +472,8 @@ window.FMHY_PAGES = [
   { h: "Free with a library card", items: [
    ["Libby","https://libbyapp.com","Free e-books and audiobooks from your local library.","US CA UK AU WW",1],
    ["Hoopla","https://www.hoopladigital.com","Free films, music and comics with a library card.","US CA AU"],
-   ["Kanopy","https://www.kanopy.com","Free films with a library or university card.","US CA UK AU"]
+   ["Kanopy","https://www.kanopy.com","Free films with a library or university card.","US CA UK AU"],
+   ["BorrowBox","https://www.borrowbox.com","Free e-books, audiobooks and magazines through many UK and Australian libraries.","UK AU"]
   ]}
  ]
 },
@@ -640,6 +642,7 @@ window.FMHY_AVOID = {
 
 /* Changelog shown on the What's new page. Newest first. */
 window.FMHY_NEWS = [
+ ["2026-12-30","Added Latest Free Stuff and BorrowBox. trnd now also shows for the UK."],
  ["2026-12-29","Added Lidl Plus (Germany, Europe and UK), Omio and Wanderu."],
  ["2026-12-28","Added ComeUp, Codeur.com and Buy Me a Coffee. Updated the Outschool link to its new teacher page."],
  ["2026-12-27","Added 8 second-hand marketplaces: Gumtree (UK and Australia), OfferUp, Kijiji, Wallapop, Marktplaats, Carousell and Vestiaire Collective. Gazelle now links straight to its trade-in page."],
