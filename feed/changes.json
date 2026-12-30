@@ -2,6 +2,33 @@
  "site": "https://freemoneyheckyeah.net",
  "updates": [
   {
+   "id": "2026-12-30T06-51-46-876Z",
+   "date": "2026-12-30",
+   "added": [
+    {
+     "name": "Latest Free Stuff",
+     "url": "https://www.latestfreestuff.co.uk",
+     "desc": "UK freebies and samples, checked and updated every day.",
+     "regions": "UK",
+     "star": false,
+     "page": "Free stuff",
+     "section": "Free samples",
+     "link": "https://freemoneyheckyeah.net/free-stuff/"
+    },
+    {
+     "name": "BorrowBox",
+     "url": "https://www.borrowbox.com",
+     "desc": "Free e-books, audiobooks and magazines through many UK and Australian libraries.",
+     "regions": "UK AU",
+     "star": false,
+     "page": "Free stuff",
+     "section": "Free with a library card",
+     "link": "https://freemoneyheckyeah.net/free-stuff/"
+    }
+   ],
+   "removed": []
+  },
+  {
    "id": "2026-12-29T06-51-47-215Z",
    "date": "2026-12-29",
    "added": [
