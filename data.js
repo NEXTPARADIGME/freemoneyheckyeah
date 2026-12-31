@@ -548,7 +548,8 @@ window.FMHY_PAGES = [
    ["Inkscape","https://inkscape.org","Free vector design tool instead of Illustrator.","WW"],
    ["Blender","https://www.blender.org","Free 3D modelling, animation and video editing.","WW"],
    ["Audacity","https://www.audacityteam.org","Free audio recorder and editor.","WW"],
-   ["OBS Studio","https://obsproject.com","Free screen recording and live streaming.","WW"]
+   ["OBS Studio","https://obsproject.com","Free screen recording and live streaming.","WW"],
+   ["VLC","https://www.videolan.org/vlc/","Free media player that plays almost any video or audio file.","WW"]
   ]}
  ]
 },
@@ -559,7 +560,7 @@ window.FMHY_PAGES = [
   { h: "Online courses", items: [
    ["freeCodeCamp","https://www.freecodecamp.org","Learn to code for free, with certificates.","WW",1],
    ["Khan Academy","https://www.khanacademy.org","Free lessons from maths to economics.","WW",1],
-   ["Coursera","https://www.coursera.org","University courses, many free to audit.","WW"],
+   ["Coursera","https://www.coursera.org","University courses. You can preview many for free, and some courses are free in full without a certificate.","WW"],
    ["edX","https://www.edx.org","Free university courses to audit.","WW"],
    ["OpenClassrooms","https://openclassrooms.edu","French online courses, many free.","FR"],
    ["FUN MOOC","https://www.fun-mooc.fr","Free courses from French universities.","FR"],
@@ -572,7 +573,9 @@ window.FMHY_PAGES = [
   ]},
   { h: "Languages", items: [
    ["Duolingo","https://www.duolingo.com","Free language lessons.","WW",1],
-   ["Tandem","https://www.tandem.net","Free language exchange with natives.","WW"]
+   ["Tandem","https://www.tandem.net","Free language exchange with natives.","WW"],
+   ["Language Transfer","https://www.languagetransfer.org","Free audio courses in Spanish, French, German, Italian, Greek, Arabic, Turkish and Swahili.","WW"],
+   ["Anki","https://apps.ankiweb.net","Free flashcard app to remember vocabulary. Free on computer and Android.","WW"]
   ]}
  ]
 },
@@ -623,6 +626,7 @@ window.FMHY_AVOID = {
   ["Recruiting is the main way to earn","That is a pyramid or multi-level marketing scheme."]
  ],
  graveyard: [
+  ["Rakuten France","French marketplace with Rakuten Points rewards. Closed on 30 September 2026."],
   ["Scribie","Transcription site. In December 2026 it shows no way for new transcribers to sign up, and applications are reported as paused."],
   ["Sampler","Free samples app. Since 2024 many users report sample boxes that never ship, and there is little sign of activity."],
   ["Amazon Mechanical Turk","Microtask marketplace, closed for good on 30 September 2026."],
@@ -642,6 +646,7 @@ window.FMHY_AVOID = {
 
 /* Changelog shown on the What's new page. Newest first. */
 window.FMHY_NEWS = [
+ ["2026-12-31","Added VLC, Language Transfer and Anki. Coursera description updated: most courses now offer a free preview, not a full free audit. Rakuten France (closed 30 September 2026) added to the graveyard."],
  ["2026-12-30","Added Latest Free Stuff and BorrowBox. trnd now also shows for the UK."],
  ["2026-12-29","Added Lidl Plus (Germany, Europe and UK), Omio and Wanderu."],
  ["2026-12-28","Added ComeUp, Codeur.com and Buy Me a Coffee. Updated the Outschool link to its new teacher page."],
