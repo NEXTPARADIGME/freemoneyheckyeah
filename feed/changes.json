@@ -2,6 +2,43 @@
  "site": "https://freemoneyheckyeah.net",
  "updates": [
   {
+   "id": "2026-12-31T06-51-46-320Z",
+   "date": "2026-12-31",
+   "added": [
+    {
+     "name": "VLC",
+     "url": "https://www.videolan.org/vlc/",
+     "desc": "Free media player that plays almost any video or audio file.",
+     "regions": "WW",
+     "star": false,
+     "page": "Free films, music and books",
+     "section": "Free software",
+     "link": "https://freemoneyheckyeah.net/free-films-music-books/"
+    },
+    {
+     "name": "Language Transfer",
+     "url": "https://www.languagetransfer.org",
+     "desc": "Free audio courses in Spanish, French, German, Italian, Greek, Arabic, Turkish and Swahili.",
+     "regions": "WW",
+     "star": false,
+     "page": "Free learning",
+     "section": "Languages",
+     "link": "https://freemoneyheckyeah.net/free-courses/"
+    },
+    {
+     "name": "Anki",
+     "url": "https://apps.ankiweb.net",
+     "desc": "Free flashcard app to remember vocabulary. Free on computer and Android.",
+     "regions": "WW",
+     "star": false,
+     "page": "Free learning",
+     "section": "Languages",
+     "link": "https://freemoneyheckyeah.net/free-courses/"
+    }
+   ],
+   "removed": []
+  },
+  {
    "id": "2026-12-30T06-51-46-876Z",
    "date": "2026-12-30",
    "added": [
