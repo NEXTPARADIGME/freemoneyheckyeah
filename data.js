@@ -22,6 +22,7 @@ window.FMHY_PAGES = [
    ["Triaba","https://www.triaba.com","European survey panel with PayPal payouts.","EU WW"],
    ["Panelbase","https://www.panelbase.net","UK panel with steady survey flow and a £10 cash-out.","UK"],
    ["Pureprofile","https://www.pureprofile.com","Surveys with instant payout to PayPal or bank.","AU UK US"],
+   ["OpinionWorld","https://www.opinionworld.com","Survey panel with points for PayPal credit and gift cards.","US"],
    ["Tellwut","https://www.tellwut.com","Quick polls and surveys with points for gift cards.","US CA"],
    ["Eureka Surveys","https://www.eurekasurveys.com","Short mobile surveys for US users.","US"],
    ["Rakuten Insight","https://insight.rakuten.com","Asia-Pacific panel by Rakuten.","AS"],
@@ -169,7 +170,7 @@ window.FMHY_PAGES = [
   { h: "Student and youth discounts", items: [
    ["UNiDAYS","https://www.myunidays.com","Free student discounts at big brands.","WW",1],
    ["Student Beans","https://www.studentbeans.com","Student discount codes worldwide.","WW"],
-   ["Pass Culture","https://pass.culture.fr","French state credit for 15 to 21 year olds to spend on books, cinema and courses. The amounts were cut in 2026.","FR",1]
+   ["Pass Culture","https://pass.culture.fr","French state culture credit: €50 at 17 and €150 at 18, to spend on books, cinema, concerts and courses.","FR",1]
   ]}
  ]
 },
@@ -646,6 +647,7 @@ window.FMHY_AVOID = {
 
 /* Changelog shown on the What's new page. Newest first. */
 window.FMHY_NEWS = [
+ ["2027-01-01","Added OpinionWorld. Pass Culture now shows the current amounts: €50 at 17 and €150 at 18."],
  ["2026-12-31","Added VLC, Language Transfer and Anki. Coursera description updated: most courses now offer a free preview, not a full free audit. Rakuten France (closed 30 September 2026) added to the graveyard."],
  ["2026-12-30","Added Latest Free Stuff and BorrowBox. trnd now also shows for the UK."],
  ["2026-12-29","Added Lidl Plus (Germany, Europe and UK), Omio and Wanderu."],
