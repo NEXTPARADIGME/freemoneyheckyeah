@@ -2,6 +2,23 @@
  "site": "https://freemoneyheckyeah.net",
  "updates": [
   {
+   "id": "2027-01-01T06-52-08-620Z",
+   "date": "2027-01-01",
+   "added": [
+    {
+     "name": "OpinionWorld",
+     "url": "https://www.opinionworld.com",
+     "desc": "Survey panel with points for PayPal credit and gift cards.",
+     "regions": "US",
+     "star": false,
+     "page": "Surveys",
+     "section": "Survey panels",
+     "link": "https://freemoneyheckyeah.net/paid-surveys/"
+    }
+   ],
+   "removed": []
+  },
+  {
    "id": "2026-12-31T06-51-46-320Z",
    "date": "2026-12-31",
    "added": [
