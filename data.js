@@ -181,6 +181,7 @@ window.FMHY_PAGES = [
   { h: "Walk-to-earn apps", items: [
    ["Sweatcoin","https://sweatco.in","Turns verified steps into coins for rewards and gift cards.","WW",1],
    ["WeWard","https://wewardapp.com","Steps become cash, gifts or donations. Very popular in France.","FR EU US UK",1],
+   ["Macadam","https://macadam.app","Steps become coins you can cash out by bank transfer or gift card. First cash-out at €15, and the app shows ads.","FR EU"],
    ["Charity Miles","https://charitymiles.org","Every walk or run earns money for a charity you pick.","WW"]
   ]},
   { h: "Health and research", items: [
@@ -647,6 +648,7 @@ window.FMHY_AVOID = {
 
 /* Changelog shown on the What's new page. Newest first. */
 window.FMHY_NEWS = [
+ ["2027-01-02","Added Macadam, a walk-to-earn app popular in France and Spain."],
  ["2027-01-01","Added OpinionWorld. Pass Culture now shows the current amounts: €50 at 17 and €150 at 18."],
  ["2026-12-31","Added VLC, Language Transfer and Anki. Coursera description updated: most courses now offer a free preview, not a full free audit. Rakuten France (closed 30 September 2026) added to the graveyard."],
  ["2026-12-30","Added Latest Free Stuff and BorrowBox. trnd now also shows for the UK."],
